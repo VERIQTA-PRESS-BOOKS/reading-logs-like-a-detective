@@ -1,0 +1,5 @@
+.env
+evidence.sha256
+working/
+__pycache__/
+*.pyc

@@ -1,0 +1,66 @@
+name: veriqta-lab
+services:
+  postgres:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_DB: veriqta_orders
+      POSTGRES_USER: orders_app
+      POSTGRES_PASSWORD: ${LAB_DB_PASSWORD:?Set LAB_DB_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U orders_app -d veriqta_orders"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    networks: [backend]
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    networks: [backend]
+  orders-api:
+    build:
+      context: ./application
+    environment:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: veriqta_orders
+      DB_USER: orders_app
+      DB_PASSWORD: ${LAB_DB_PASSWORD:?Set LAB_DB_PASSWORD}
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      VERIQTA_ENV: lab
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    networks: [backend]
+  notification-worker:
+    build:
+      context: ./application
+    command: ["python", "worker.py"]
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      VERIQTA_ENV: lab
+    depends_on:
+      redis: {condition: service_healthy}
+    networks: [backend]
+  nginx:
+    image: nginx:1.28-alpine
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      orders-api: {condition: service_started}
+    networks: [backend]
+networks:
+  backend: {}
+volumes:
+  postgres-data: {}
