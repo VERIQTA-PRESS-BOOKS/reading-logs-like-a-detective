@@ -1,0 +1,20 @@
+2026-10-14T10:10:00Z INFO request_id=req-2038 order request received
+2026-10-14T10:10:00Z INFO request_id=req-2038 inventory request started
+2026-10-14T10:10:01Z INFO request_id=req-2038 inventory response received status=200
+2026-10-14T10:10:01Z INFO request_id=req-2038 order processing completed status=201
+2026-10-14T10:15:00Z INFO request_id=req-2041 order request received
+2026-10-14T10:15:00Z INFO request_id=req-2041 inventory request started
+2026-10-14T10:15:03Z ERROR request_id=req-2041 dependency=inventory-service message="request timed out"
+2026-10-14T10:15:03Z WARN request_id=req-2041 order processing failed
+2026-10-14T10:15:04Z INFO request_id=req-2042 order request received
+2026-10-14T10:15:04Z INFO request_id=req-2042 inventory request started
+2026-10-14T10:15:05Z INFO request_id=req-2042 inventory response received status=200
+2026-10-14T10:15:05Z INFO request_id=req-2042 order processing completed status=201
+2026-10-14T10:15:03Z INFO request_id=req-2044 order request received
+2026-10-14T10:15:03Z INFO request_id=req-2044 inventory request started
+2026-10-14T10:15:06Z ERROR request_id=req-2044 dependency=inventory-service message="request timed out"
+2026-10-14T10:15:06Z WARN request_id=req-2044 order processing failed
+2026-10-14T10:15:06Z INFO request_id=req-2047 order request received
+2026-10-14T10:15:06Z INFO request_id=req-2047 inventory request started
+2026-10-14T10:15:09Z ERROR request_id=req-2047 dependency=inventory-service message="request timed out"
+2026-10-14T10:15:09Z WARN request_id=req-2047 order processing failed
