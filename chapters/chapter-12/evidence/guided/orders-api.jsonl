@@ -1,0 +1,4 @@
+{"timestamp":"2026-10-14T12:00:00.120Z","environment":"prod","service":"orders-api","level":"INFO","event":"request_received","request_id":"req-1212"}
+{"timestamp":"2026-10-14T12:00:00.160Z","environment":"prod","service":"orders-api","level":"INFO","event":"reservation_started","request_id":"req-1212","operation_id":"reserve-1212"}
+{"timestamp":"2026-10-14T12:00:00.800Z","environment":"prod","service":"orders-api","level":"ERROR","event":"reservation_call_failed","request_id":"req-1212","operation_id":"reserve-1212","failure":"deadline_exceeded"}
+{"timestamp":"2026-10-14T12:00:00.810Z","environment":"prod","service":"orders-api","level":"INFO","event":"response_prepared","request_id":"req-1212","status":503}

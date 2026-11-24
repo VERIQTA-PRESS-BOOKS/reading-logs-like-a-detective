@@ -1,0 +1,5 @@
+{"timestamp":"2026-10-14T12:00:00.180Z","environment":"prod","service":"inventory-service","level":"INFO","event":"reservation_received","operation_id":"reserve-1212"}
+{"timestamp":"2026-10-14T12:00:00.195Z","environment":"prod","service":"inventory-service","level":"INFO","event":"pool_acquire_started","operation_id":"reserve-1212","pool_active":8,"pool_limit":8,"pool_waiters":3}
+{"timestamp":"2026-10-14T12:00:00.750Z","environment":"prod","service":"inventory-service","level":"WARN","event":"pool_acquire_timeout","operation_id":"reserve-1212","wait_ms":555}
+{"timestamp":"2026-10-14T12:00:00.760Z","environment":"prod","service":"inventory-service","level":"INFO","event":"reservation_aborted","operation_id":"reserve-1212","reason":"pool_acquire_timeout"}
+{"timestamp":"2026-10-14T12:00:00.761Z","environment":"staging","service":"inventory-service","level":"INFO","event":"reservation_received","operation_id":"reserve-1212","note":"collision-test"}

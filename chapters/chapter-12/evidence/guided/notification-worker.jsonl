@@ -1,0 +1,2 @@
+{"timestamp":"2026-10-14T12:00:00.050Z","environment":"prod","service":"notification-worker","level":"ERROR","event":"delivery_failed","job_id":"job-other-12"}
+{"timestamp":"2026-10-14T12:00:00.900Z","environment":"prod","service":"notification-worker","level":"INFO","event":"retry_scheduled","job_id":"job-other-12"}

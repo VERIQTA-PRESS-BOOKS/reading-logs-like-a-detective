@@ -1,0 +1,2 @@
+{"timestamp":"2026-10-14T14:22:00.100Z","environment":"prod","service":"nginx","level":"INFO","event":"request_accepted","request_id":"req-1299"}
+{"timestamp":"2026-10-14T14:22:00.360Z","environment":"prod","service":"nginx","level":"INFO","event":"request_finished","request_id":"req-1299","status":500}
