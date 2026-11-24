@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="429" viewBox="0 0 1000 429">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="40" y="45" font-family="sans-serif" font-size="24" font-weight="bold" fill="#18212B">Figure 15.1 — Gateway exchange boundaries</text>
+<rect x="48" y="70" width="900" height="62" rx="8" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="67" y="95" font-family="sans-serif" font-size="18" font-weight="bold">Client request</text>
+<text x="67" y="117" font-family="sans-serif" font-size="14">Final gateway outcome is observed in access log</text>
+<rect x="48" y="146" width="900" height="62" rx="8" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="67" y="171" font-family="sans-serif" font-size="18" font-weight="bold">Connection attempt</text>
+<text x="67" y="193" font-family="sans-serif" font-size="14">Connection refused: upstream exchange not established</text>
+<rect x="48" y="222" width="900" height="62" rx="8" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="67" y="247" font-family="sans-serif" font-size="18" font-weight="bold">Response header phase</text>
+<text x="67" y="269" font-family="sans-serif" font-size="14">Premature closure or invalid headers: investigate selected upstream</text>
+<rect x="48" y="298" width="900" height="62" rx="8" fill="#F2F2F2" stroke="#333" stroke-width="1.5"/>
+<text x="67" y="323" font-family="sans-serif" font-size="18" font-weight="bold">Response delivered</text>
+<text x="67" y="345" font-family="sans-serif" font-size="14">Only a corroborated response supports upstream-origin classification</text>
+</svg>

@@ -1,0 +1,2 @@
+{"time":"2026-10-14T10:42:18.099Z","source":"nginx-error","connection":"8101","request":"GET /api/orders/42 HTTP/1.1","upstream_addr":"10.20.0.12:8080","event":"connect_refused","message":"connect() failed (111: Connection refused) while connecting to upstream"}
+{"time":"2026-10-14T10:42:19.199Z","source":"nginx-error","connection":"8102","request":"GET /api/orders/43 HTTP/1.1","upstream_addr":"10.20.0.11:8080","event":"header_incomplete","message":"upstream prematurely closed connection while reading response header from upstream"}
