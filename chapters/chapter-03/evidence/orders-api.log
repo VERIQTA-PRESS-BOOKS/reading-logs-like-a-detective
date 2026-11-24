@@ -1,0 +1,13 @@
+2026-10-14T14:17:20.000Z INFO request_id=req-7199 operation=inventory_lookup started
+2026-10-14T14:17:20.480Z INFO request_id=req-7199 operation=inventory_lookup completed
+2026-10-14T14:17:20.490Z INFO request_id=req-7199 order_completed status=201
+2026-10-14T14:18:03.000Z INFO revision=42 inventory_timeout_ms=250
+2026-10-14T14:22:10.000Z INFO request_id=req-7202 operation=inventory_lookup started
+2026-10-14T14:22:10.250Z ERROR request_id=req-7202 dependency=inventory-service message="request timed out"
+2026-10-14T14:22:12.000Z INFO request_id=req-7203 operation=inventory_lookup started
+2026-10-14T14:22:12.182Z INFO request_id=req-7203 operation=inventory_lookup completed
+2026-10-14T14:22:12.190Z INFO request_id=req-7203 order_completed status=201
+2026-10-14T14:22:14.000Z INFO request_id=req-7204 operation=inventory_lookup started
+2026-10-14T14:22:14.250Z ERROR request_id=req-7204 dependency=inventory-service message="request timed out"
+2026-10-14T14:22:18.000Z INFO request_id=req-7206 operation=inventory_lookup started
+2026-10-14T14:22:18.250Z ERROR request_id=req-7206 dependency=inventory-service message="request timed out"

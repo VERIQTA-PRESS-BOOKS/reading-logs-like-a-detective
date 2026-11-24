@@ -1,0 +1,5 @@
+2026-10-14T14:17:20.490Z request_id=req-7199 status=201 upstream=orders-api
+2026-10-14T14:22:10.252Z request_id=req-7202 status=503 upstream=orders-api
+2026-10-14T14:22:12.190Z request_id=req-7203 status=201 upstream=orders-api
+2026-10-14T14:22:14.252Z request_id=req-7204 status=503 upstream=orders-api
+2026-10-14T14:22:18.252Z request_id=req-7206 status=503 upstream=orders-api

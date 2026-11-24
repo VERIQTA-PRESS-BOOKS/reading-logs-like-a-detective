@@ -1,0 +1,4 @@
+2026-10-14T15:32:10Z INFO request_id=req-8301 operation=inventory_lookup started
+2026-10-14T15:32:10Z ERROR request_id=req-8301 operation=inventory_lookup timed_out
+2026-10-14T15:32:10Z ERROR request_id=req-8301 message="database update skipped after dependency timeout"
+2026-10-14T15:32:14Z ERROR request_id=req-8304 message="database update skipped after dependency timeout"

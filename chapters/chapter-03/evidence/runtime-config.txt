@@ -1,0 +1,53 @@
+Environment:
+VERIQTA simulated production
+
+Incident:
+VQ-INC-003
+
+Service:
+orders-api
+
+Previous revision:
+41
+
+Previous declared inventory timeout:
+800 ms
+
+Active revision reported:
+42
+
+Current declared inventory timeout:
+250 ms
+
+Current runtime diagnostic setting:
+250 ms
+
+Dependency:
+inventory-service
+
+Caller behavior:
+The application reports a timeout when its
+inventory operation exceeds its deadline.
+
+Cancellation behavior:
+The simulated dependency continues processing
+after the caller's deadline expires.
+
+Gateway behavior:
+orders-api returns HTTP 503 for dependency timeout.
+The gateway forwards that status.
+
+Clock synchronization:
+Not independently verified.
+
+Inventory service performance baseline:
+Not supplied beyond the selected records.
+
+Connection-pool telemetry:
+Not supplied.
+
+Network telemetry:
+Not supplied.
+
+Independent runtime configuration verification:
+Not performed.
