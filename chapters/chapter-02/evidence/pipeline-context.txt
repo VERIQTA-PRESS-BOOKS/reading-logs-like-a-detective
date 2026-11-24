@@ -1,0 +1,47 @@
+Environment:
+VERIQTA simulated production
+
+Incident:
+VQ-INC-002
+
+Source application:
+orders-api
+
+Source records:
+application.jsonl
+
+Collector output:
+collected.jsonl
+
+Collector timestamp mapping:
+@timestamp is populated from observed_timestamp.
+
+Collector observed_timestamp:
+Assigned when the collector receives each record.
+
+Original event timestamp:
+Not retained in collected.jsonl.
+
+Original operation field:
+Not retained in collected.jsonl.
+
+Original duration_ms field:
+Not retained in collected.jsonl.
+
+Original source severity:
+Normalized to uppercase.
+
+Source and collector clock synchronization:
+Not independently verified.
+
+Collector record completeness:
+Not independently verified.
+
+Source record completeness:
+Not independently verified.
+
+Inventory service records:
+Not supplied.
+
+Trace data:
+Not supplied.

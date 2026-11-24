@@ -1,0 +1,6 @@
+{"timestamp":"2026-10-14T14:27:14.100Z","level":"INFO","service":"orders-api","instance":"orders-api-b","request_id":"req-6102","operation":"create_order","message":"request received"}
+{"timestamp":"2026-10-14T14:27:15.200Z","level":"INFO","service":"orders-api","instance":"orders-api-b","request_id":"req-6102","operation":"inventory_lookup","message":"dependency request started"}
+{"timestamp":"2026-10-14T14:27:18.426Z","level":"ERROR","service":"orders-api","instance":"orders-api-b","request_id":"req-6102","operation":"inventory_lookup","duration_ms":3000,"message":"inventory request timed out"}
+{"timestamp":"2026-10-14T14:27:18.430Z","level":"WARN","service":"orders-api","instance":"orders-api-b","request_id":"req-6102","operation":"create_order","message":"order request failed"}
+{"timestamp":"2026-10-14T14:27:19.100Z","level":"INFO","service":"orders-api","instance":"orders-api-a","request_id":"req-6103","operation":"create_order","message":"request received"}
+{"timestamp":"2026-10-14T14:27:19.850Z","level":"INFO","service":"orders-api","instance":"orders-api-a","request_id":"req-6103","operation":"create_order","message":"order request completed"}
