@@ -1,0 +1,3 @@
+2026-10-14T10:15:02Z level=error upstream=orders-api message="upstream timed out while reading response header from upstream"
+2026-10-14T10:15:05Z level=error upstream=orders-api message="upstream timed out while reading response header from upstream"
+2026-10-14T10:15:08Z level=error upstream=orders-api message="upstream timed out while reading response header from upstream"
