@@ -1,0 +1,6 @@
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_loaded","revision":"cfg-16","stream":"stdout","time":"2026-10-14T10:16:10.080000Z"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_rejected","expected":"positive_integer","key":"ORDERS_QUEUE_CAPACITY","revision":"cfg-16","stream":"stderr","time":"2026-10-14T10:16:12.300000Z","value":"unlimited"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_loaded","revision":"cfg-16","stream":"stdout","time":"2026-10-14T10:16:25.120000Z"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_rejected","expected":"positive_integer","key":"ORDERS_QUEUE_CAPACITY","revision":"cfg-16","stream":"stderr","time":"2026-10-14T10:16:27.290000Z","value":"unlimited"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_loaded","revision":"cfg-16","stream":"stdout","time":"2026-10-14T10:16:40.120000Z"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"lab","event":"config_rejected","expected":"positive_integer","key":"ORDERS_QUEUE_CAPACITY","revision":"cfg-16","stream":"stderr","time":"2026-10-14T10:16:42.270000Z","value":"unlimited"}

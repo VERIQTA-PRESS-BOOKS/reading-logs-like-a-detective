@@ -1,0 +1,5 @@
+# Chapter 16 — Instructor solution, separate from student worksheet
+
+The selected container has 3 bounded executions, each over 12 seconds. The application reports config rejection of `ORDERS_QUEUE_CAPACITY=unlimited` once per execution. All three exit with 78; no selected runtime record reports OOM kill. The unrelated OOM record is a different container; staging configuration failure is another environment. The runtime start/die sequence supports three executions but does not, alone, prove the actor initiating subsequent starts. Docker restart-policy context is plausible, not independently reproduced. The configured value's provenance is unresolved.
+
+Independent case: The payment container's successful health probe was a narrow probe observation. Partial API audit with an accepted stop request by deployment service account supports deployment involvement, yet does not prove controller policy motivation or every later runtime signal. Exit 137 alone is not a kernel OOM attribution; the unrelated worker's OOM state cannot be joined.

@@ -1,0 +1,6 @@
+{"Action":"start","Actor":{"Attributes":{"name":"veriqta-orders-api","pid":"6101"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:00.010000Z"}
+{"Action":"die","Actor":{"Attributes":{"exitCode":"78","name":"veriqta-orders-api","oomKilled":"false"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:12.420000Z"}
+{"Action":"start","Actor":{"Attributes":{"name":"veriqta-orders-api","pid":"6118"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:15.050000Z"}
+{"Action":"die","Actor":{"Attributes":{"exitCode":"78","name":"veriqta-orders-api","oomKilled":"false"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:27.410000Z"}
+{"Action":"start","Actor":{"Attributes":{"name":"veriqta-orders-api","pid":"6144"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:30.040000Z"}
+{"Action":"die","Actor":{"Attributes":{"exitCode":"78","name":"veriqta-orders-api","oomKilled":"false"},"ID":"a16f0d3b77c2"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:42.390000Z"}

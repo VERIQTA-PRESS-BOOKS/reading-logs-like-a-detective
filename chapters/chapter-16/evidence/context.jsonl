@@ -1,0 +1,2 @@
+{"Action":"die","Actor":{"Attributes":{"exitCode":"137","oomKilled":"true"},"ID":"other-container"},"Type":"container","scope":{"boot":"boot-vq-16","environment":"lab"},"time":"2026-10-14T10:16:26Z"}
+{"boot":"boot-vq-16","container_id":"a16f0d3b77c2","environment":"staging","event":"config_rejected","expected":"hostname","key":"DATABASE_HOST","revision":"cfg-test","stream":"stderr","time":"2026-10-14T10:16:41Z","value":"bad"}
