@@ -1,0 +1,1 @@
+{"container":"orders-api","count":3,"first_observed":"2026-10-14T10:14:03.000Z","kind":"aggregated_event","last_observed":"2026-10-14T10:14:09.000Z","message":"Liveness probe failed: connection refused","namespace":"veriqta-investigation","pod":"orders-api-6c9b8f6d7c-x4m2q","pod_uid":"a1111111-2222-4333-8444-555555555555","reason":"Unhealthy","time":"2026-10-14T10:14:10.100Z"}
