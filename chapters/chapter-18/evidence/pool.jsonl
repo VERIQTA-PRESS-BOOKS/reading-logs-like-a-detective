@@ -1,0 +1,1 @@
+{"event":"pool_snapshot","idle":0,"in_use":2,"max_size":2,"metric_scope":"one-orders-api-process","occupied_handles":["conn-a","conn-b"],"pending":1,"pending_ids":["acq-018-c"],"pool":"orders-primary","source":"orders-pool","time":"2026-10-14T09:41:04.000Z"}

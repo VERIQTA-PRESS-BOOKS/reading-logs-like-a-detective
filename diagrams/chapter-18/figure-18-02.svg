@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<rect width="960" height="480" fill="white"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0 0 L10 3.5 L0 7 Z" fill="#333"/></marker></defs>
+<text x="35" y="42" font-family="Liberation Sans" font-size="22" font-weight="bold" fill="#151515">Figure 18.2 | Lock dependencies inside PostgreSQL</text>
+<rect x="35" y="160" width="215" height="96" rx="5" fill="#f4f4f4" stroke="#555" stroke-width="1.8"/>
+<text x="142.5" y="195.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Backend 4210</text>
+<text x="142.5" y="213.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">idle in transaction</text>
+<text x="142.5" y="231.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">ClientRead</text>
+<rect x="380" y="85" width="235" height="85" rx="5" fill="#f4f4f4" stroke="#555" stroke-width="1.8"/>
+<text x="497.5" y="123.5" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Backend 4311</text>
+<text x="497.5" y="141.5" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Lock: transactionid</text>
+<rect x="380" y="240" width="235" height="85" rx="5" fill="#f4f4f4" stroke="#555" stroke-width="1.8"/>
+<text x="497.5" y="278.5" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Backend 4312</text>
+<text x="497.5" y="296.5" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Lock: transactionid</text>
+<rect x="700" y="155" width="225" height="100" rx="5" fill="#f4f4f4" stroke="#555" stroke-width="1.8"/>
+<text x="812.5" y="192.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">pg_blocking_pids()</text>
+<text x="812.5" y="210.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">Independent snapshot</text>
+<text x="812.5" y="228.0" text-anchor="middle" font-family="Liberation Sans" font-size="15" fill="#161616">4210 reported</text>
+<path d="M250,208.0 L380,127.5" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="315.0" y="160.75" text-anchor="middle" font-family="Liberation Sans" font-size="12" fill="#444">blocks</text>
+<path d="M250,208.0 L380,282.5" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="315.0" y="238.25" text-anchor="middle" font-family="Liberation Sans" font-size="12" fill="#444">blocks</text>
+<path d="M615,127.5 L700,205.0" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M615,282.5 L700,205.0" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

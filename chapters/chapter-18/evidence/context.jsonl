@@ -1,0 +1,2 @@
+{"backend_pid":4999,"event":"select_one_ok","server_id":"veriqta-pg-primary-01","source":"health","time":"2026-10-14T09:41:04.000Z"}
+{"backend_pid":5222,"event":"query_error","server_id":"veriqta-pg-primary-01","source":"inventory-worker","time":"2026-10-14T09:41:04.200Z"}

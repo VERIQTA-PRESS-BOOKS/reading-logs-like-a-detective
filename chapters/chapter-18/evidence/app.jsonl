@@ -1,0 +1,4 @@
+{"backend_pid":4311,"backend_start":"2026-10-14T09:30:00Z","event":"pool_checkout","handle":"conn-a","pool":"orders-primary","request_id":"req-a","server_id":"veriqta-pg-primary-01","session_id":"671e.10d7","source":"orders-api","time":"2026-10-14T09:41:00.000Z"}
+{"backend_pid":4312,"backend_start":"2026-10-14T09:30:00Z","event":"pool_checkout","handle":"conn-b","pool":"orders-primary","request_id":"req-b","server_id":"veriqta-pg-primary-01","session_id":"671e.10d8","source":"orders-api","time":"2026-10-14T09:41:01.000Z"}
+{"acquisition_id":"acq-018-c","event":"acquire_started","pool":"orders-primary","request_id":"req-c","source":"orders-api","time":"2026-10-14T09:41:03.000Z"}
+{"acquisition_id":"acq-018-c","event":"acquire_timeout","pool":"orders-primary","request_id":"req-c","source":"orders-api","time":"2026-10-14T09:41:05.000Z","wait_ms":2000}
