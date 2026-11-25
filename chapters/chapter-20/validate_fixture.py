@@ -27,7 +27,6 @@ reject('invalid_clock',lambda d:d['orders.jsonl'][0].update(ingest_time='2026-10
 reject('observation_after_ingest',lambda d:d['inventory.jsonl'][0].update(observed_time='2026-10-14T09:30:00Z'))
 reject('malformed_sequence',lambda d:d['inventory.jsonl'][1].update(sequence='sixteen'))
 reject('unverified_gap',lambda d:d['collector.jsonl'][2].update(expected_sequence=88))
-reject('duplicate_event_id_wrong_instance',lambda d:d['gateway.jsonl'][2].update(source_instance='gateway-02')) if False else None
 reject('missing_source_instance',lambda d:d['orders.jsonl'][0].pop('source_instance'))
 reject('wrong_source_lifetime',lambda d:d['inventory.jsonl'][0].update(source_lifetime='new-boot'))
 reject('bad_stream',lambda d:d['inventory.jsonl'][0].pop('stream'))
