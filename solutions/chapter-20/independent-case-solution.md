@@ -1,0 +1,3 @@
+# Chapter 20 — Independent case solution
+
+The dashboard's twelve displayed rows are an explicitly truncated page, not an exhaustive count of checkout failures. The calculated ten-minute metric count of 137 represents an instrumented operation population, not distinct customers or necessarily log rows. The 84 complaints cover a different time window and may include repeated reports. The collector's 44 dropped records are interval-specific and not demonstrated to belong to failed checkout operations. Differences in application log schema and late ingestion can independently exclude records. The final distinct affected-customer count is **unresolved** without reliable identity reconciliation and completeness evidence.
