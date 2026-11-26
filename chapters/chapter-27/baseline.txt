@@ -1,0 +1,8 @@
+cedar/ord-2701 accepted=202 published=acknowledged ack=br-2702 worker=WRITE_REPORTED projection=present api_status=ready
+birch/ord-2702 accepted=202 published=acknowledged ack=br-2704 worker=SUPPRESSION_REPORTED projection=not_found api_status=pending
+birch/ord-2703 accepted=202 published=acknowledged ack=br-2706 worker=WRITE_REPORTED projection=present api_status=ready
+dedupe_policy=GLOBAL_KEY_ONLY (fixture source reported; business correctness requires domain assessment)
+raw_records=38 source_files=8
+finding=CROSS_TENANT_DEDUP_KEY_COLLISION_REPORTED_dd-2702
+finding=DECLARED_BUSINESS_SCOPE_DIFFERS_FROM_EFFECTIVE_DEDUP_KEY
+fleet_wide_root_cause=NOT_ASSESSED; remediation=NOT_EXECUTED
