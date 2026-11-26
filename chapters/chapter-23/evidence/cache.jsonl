@@ -1,0 +1,2 @@
+{"cache_key":"price:sku-7","environment":"prod","event":"request_received","event_id":"cache-231","event_time":"2026-10-14T11:24:10.130Z","operation_id":"op-2307","service":"price-cache"}
+{"client_delivery":"unverified","environment":"prod","event":"lookup_finished","event_id":"cache-232","event_time":"2026-10-14T11:24:11.100Z","operation_id":"op-2307","outcome":"deadline_exceeded","service":"price-cache"}

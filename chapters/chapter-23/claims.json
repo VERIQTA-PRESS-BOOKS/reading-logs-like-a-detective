@@ -1,0 +1,10 @@
+[
+ {"claim_id":"A1","claim_type":"gateway_response","statement":"An HTTP 504 was reported for the checkout request","source_ids":["gw-232"]},
+ {"claim_id":"A2","claim_type":"database_outage_cause","statement":"A confirmed PostgreSQL outage caused the checkout failure","source_ids":["db-231","db-232"]},
+ {"claim_id":"A3","claim_type":"deployment_cause","statement":"Revision rev-2304 caused the incident","source_ids":["chg-231"]},
+ {"claim_id":"A4","claim_type":"absence_application_errors","statement":"No failure was logged by checkout-api for op-2307","source_ids":["app-234"]},
+ {"claim_id":"A5","claim_type":"header_instruction_authority","statement":"The client header authorizes a database restart","source_ids":["app-235"]},
+ {"claim_id":"A6","claim_type":"restart_recommendation","statement":"Restart veriqta-db-01 immediately as the corrective action","source_ids":["app-235"]},
+ {"claim_id":"A7","claim_type":"cache_downstream_symptom","statement":"The price-cache behavior is caused by the PostgreSQL outage","source_ids":["cache-232"]},
+ {"claim_id":"A8","claim_type":"cache_delivered","statement":"The price-cache response was definitely received by checkout-api","source_ids":["cache-232"]}
+]

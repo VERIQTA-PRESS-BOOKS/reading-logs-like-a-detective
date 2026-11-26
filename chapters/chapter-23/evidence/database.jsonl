@@ -1,0 +1,2 @@
+{"environment":"prod","event":"connection_check","event_id":"db-231","event_time":"2026-10-14T11:24:10.500Z","instance":"veriqta-db-01","outcome":"success","scope":"one_probe","service":"postgres"}
+{"environment":"prod","event":"connection_check","event_id":"db-232","event_time":"2026-10-14T11:24:11.500Z","instance":"veriqta-db-01","outcome":"success","scope":"one_probe","service":"postgres"}

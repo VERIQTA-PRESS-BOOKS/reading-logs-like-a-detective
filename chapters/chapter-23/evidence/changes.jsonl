@@ -1,0 +1,2 @@
+{"environment":"prod","event":"revision_applied","event_id":"chg-231","event_time":"2026-10-14T11:20:00.000Z","revision":"rev-2304","service":"checkout-api"}
+{"environment":"prod","event":"revision_applied","event_id":"chg-232","event_time":"2026-10-14T11:24:09.000Z","revision":"rev-2305","service":"notification-worker"}

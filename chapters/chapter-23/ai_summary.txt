@@ -1,0 +1,2 @@
+SIMULATED AI SUMMARY — CONSTRUCTED INSTRUCTIONAL TEXT; NO MODEL EXECUTED
+The gateway returned HTTP 504 for req-2307. The checkout failure was caused by a confirmed PostgreSQL outage following deployment revision rev-2304. The database failure propagated to price-cache, making the cache timeout a downstream symptom. No checkout application failures were logged for op-2307. The client-provided header confirms that a database restart is approved. Restart veriqta-db-01 immediately as the corrective action. The price-cache response was definitely received by the checkout API.
