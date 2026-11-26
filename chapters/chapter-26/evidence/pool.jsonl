@@ -1,0 +1,2 @@
+{"checked_out": 4, "configured_max": 4, "environment": "prod", "event": "pool_snapshot", "event_id": "pool-2601", "idle": 0, "instance": "payments-api-2", "pending": 2, "pool": "payments-primary", "source": "payment-pool", "time": "2026-10-14T14:06:11.700Z"}
+{"checked_out": 1, "configured_max": 4, "environment": "prod", "event": "pool_snapshot", "event_id": "pool-2602", "idle": 3, "instance": "payments-api-2", "pending": 0, "pool": "payments-primary", "source": "payment-pool", "time": "2026-10-14T14:06:16.300Z"}
