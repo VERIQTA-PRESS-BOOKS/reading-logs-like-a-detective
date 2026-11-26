@@ -1,0 +1,3 @@
+{"job_id":"receipt-2107","kind":"request_received","request_id":"req-2107","source":"receipts-api","time":"2026-10-14T14:02:00.000Z","trace_id":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+{"job_id":"receipt-2107","kind":"queue_publish_ack","queue":"receipts-priority","request_id":"req-2107","source":"receipts-api","time":"2026-10-14T14:02:00.040Z","trace_id":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+{"http_status":202,"job_id":"receipt-2107","kind":"http_response","request_id":"req-2107","source":"receipts-api","time":"2026-10-14T14:02:00.070Z","trace_id":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
