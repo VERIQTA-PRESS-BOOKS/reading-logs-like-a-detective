@@ -1,0 +1,2 @@
+{"action":"scheduled_backup","change_id":"CHG-2201","environment":"prod","event_id":"chg-01","kind":"change_approved","principal_id":"svc-backup","source":"change-registry","time":"2026-10-14T10:10:30.000Z","window_end":"2026-10-14T10:30:00Z","window_start":"2026-10-14T10:00:00Z"}
+{"account_id":"analyst-07","action":"billing-summary-export","environment":"prod","event_id":"chg-02","kind":"approval_lookup","result":"no_matching_record","search_scope":"registered_changes_at_10:12:30Z","source":"change-registry","time":"2026-10-14T10:12:30.000Z"}
