@@ -1,0 +1,1 @@
+Synthetic structural test input only. Reference event `VQ-INC-025/application/app-2502` is an illustrative scoped citation; this JSON does not include the original event. A passing structural check **does not verify the source record**.
