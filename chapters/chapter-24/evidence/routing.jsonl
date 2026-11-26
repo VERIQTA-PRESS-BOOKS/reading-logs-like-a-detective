@@ -1,0 +1,1 @@
+{"configured_weight_percent": 20, "environment": "prod", "event": "traffic_policy_applied", "event_id": "route-2401", "new_revision": "rev-24b", "old_revision": "rev-24a", "policy_id": "route-pol-24", "route": "POST /orders", "source": "canary-router", "time": "2026-10-14T09:03:55.000Z"}
