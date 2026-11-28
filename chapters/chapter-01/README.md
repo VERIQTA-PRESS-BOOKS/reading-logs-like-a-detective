@@ -10,9 +10,7 @@ These five records are **synthetic instructional evidence**, not a real VERIQTA 
 git clone https://github.com/VERIQTA-PRESS-BOOKS/reading-logs-like-a-detective.git
 cd reading-logs-like-a-detective/chapters/chapter-01
 ls -1 evidence/
-mkdir -p working
-cp evidence/*.log evidence/service-context.txt working/
-sha256sum evidence/*.log evidence/service-context.txt > evidence.sha256
+python3 ../../tools/preserve_evidence.py evidence working evidence.sha256
 grep 'req-2038' working/application.log
 grep 'ERROR' working/application.log
 grep 'status=504' working/nginx-access.log

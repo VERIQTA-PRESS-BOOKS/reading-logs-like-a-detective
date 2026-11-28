@@ -14,8 +14,8 @@ Your objective is to determine what this evidence actually establishes before es
 
 ## Steps
 
-1. Preserve original evidence using `mkdir -p working && cp evidence/*.log evidence/service-context.txt working/`.
-2. Record integrity baseline using `sha256sum evidence/*.log evidence/service-context.txt > evidence.sha256`.
+1. Preserve original evidence and create a checksum baseline using `python3 ../../tools/preserve_evidence.py evidence working evidence.sha256`.
+2. Keep a trusted copy of the checksum baseline independently under controlled custody; do not replace it during repeat runs.
 3. Review successful recorded path: `grep 'req-2038' working/application.log`.
 4. Find three reported application failures: `grep 'ERROR' working/application.log`.
 5. Examine NGINX HTTP outcomes: `grep 'status=504' working/nginx-access.log`.
