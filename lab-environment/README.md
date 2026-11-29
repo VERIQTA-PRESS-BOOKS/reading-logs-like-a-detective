@@ -35,4 +35,6 @@ bash validation/smoke-test.sh
 
 Redis persistence is disabled and the worker uses destructive BRPOP: queued messages may be lost. `docker compose down` retains the named PostgreSQL volume; `docker compose down -v` destroys the named PostgreSQL data volume. Preserve evidence first.
 
-**Validation status:** local static syntax/structure checks completed; live Docker five-container execution and image digest locking remain pending. Do not describe as production tested.
+**Validation status:** The baseline and controlled Redis failure were exercised on disposable Ubuntu Docker before pinning. The reproducible candidate pins the Python, PostgreSQL, Redis and NGINX image digests and Python dependencies; verify the candidate's current CI run and supported platform before use. This educational lab is not production software.
+
+**Reproducibility and maintenance:** Image digests and Python package versions are intentionally fixed. Update them together in a maintenance change, rebuild, and rerun both the healthy and controlled-failure checks. The recorded validation is for Linux amd64; other architectures and environments require their own verification.
