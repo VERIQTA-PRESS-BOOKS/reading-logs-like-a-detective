@@ -1,7 +1,7 @@
 name: Chapter 4 lab verification
 on:
   push:
-    branches: [codex/chapter-04-reproducible]
+    branches: [main, codex/chapter-04-reproducible]
 permissions:
   contents: read
 jobs:
