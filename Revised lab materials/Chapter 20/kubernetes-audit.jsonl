@@ -1,0 +1,5 @@
+
+{"auditID":"audit-201","stage":"ResponseComplete","verb":"get","user":{"username":"system:serviceaccount:reports:report-worker"},"objectRef":{"resource":"secrets","namespace":"production","name":"orders-database"},"responseStatus":{"code":403},"stageTimestamp":"2025-11-09T06:10:01Z"}
+{"auditID":"audit-202","stage":"ResponseComplete","verb":"get","user":{"username":"system:serviceaccount:reports:report-worker"},"objectRef":{"resource":"configmaps","namespace":"reports","name":"report-config"},"responseStatus":{"code":200},"stageTimestamp":"2025-11-09T06:10:02Z"}
+{"auditID":"audit-203","stage":"ResponseComplete","verb":"get","user":{"username":"system:serviceaccount:production:orders-api"},"objectRef":{"resource":"secrets","namespace":"production","name":"orders-database"},"responseStatus":{"code":200},"stageTimestamp":"2025-11-09T06:10:03Z"}
+{"auditID":"audit-204","stage":"ResponseComplete","verb":"get","user":{"username":"system:serviceaccount:reports:report-worker"},"objectRef":{"resource":"secrets","namespace":"production","name":"orders-database"},"responseStatus":{"code":200},"stageTimestamp":"2025-11-09T06:15:01Z"}

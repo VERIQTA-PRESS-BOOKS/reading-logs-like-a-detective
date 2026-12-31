@@ -1,0 +1,14 @@
+{
+  "alert_id": "SEC-2025-020",
+  "timestamp": "2025-11-09T02:18:00Z",
+  "rule_name": "Unexpected privileged activity",
+  "severity": "high",
+  "host": "orders-prod-02",
+  "principal": "deploy",
+  "related_events": [
+    "auth-2001",
+    "sudo-2001",
+    "service-2001"
+  ],
+  "status": "investigation_required"
+}

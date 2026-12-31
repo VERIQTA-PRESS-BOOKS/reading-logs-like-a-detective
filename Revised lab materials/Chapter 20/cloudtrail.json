@@ -1,0 +1,18 @@
+{
+  "eventVersion": "1.09",
+  "eventTime": "2025-11-09T05:12:18Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "AuthorizeSecurityGroupIngress",
+  "awsRegion": "eu-west-1",
+  "sourceIPAddress": "198.51.100.91",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::123456789012:assumed-role/OperationsRole/session-2041"
+  },
+  "requestParameters": {
+    "groupId": "sg-0123456789abcdef0"
+  },
+  "eventID": "b4e61a90-1c42-4ea9-a1ce-44295a4de020",
+  "readOnly": false,
+  "eventCategory": "Management"
+}

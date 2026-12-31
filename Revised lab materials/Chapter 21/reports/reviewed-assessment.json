@@ -1,0 +1,74 @@
+
+{
+  "incident_id": "VQ-INC-021",
+  "claims": [
+    {
+      "claim_id": "CL-101",
+      "claim": "The application pool reached four occupied connections.",
+      "status": "observed",
+      "evidence_ids": ["A0501", "A0601"]
+    },
+    {
+      "claim_id": "CL-102",
+      "claim": "An inventory configuration change introduced a ten-second processing delay.",
+      "status": "supported",
+      "evidence_ids": ["C0001", "I0102"]
+    },
+    {
+      "claim_id": "CL-103",
+      "claim": "The selected request retained a database connection during its inventory wait.",
+      "status": "supported",
+      "evidence_ids": [
+        "A0101",
+        "A0103",
+        "A0104",
+        "A0106"
+      ]
+    },
+    {
+      "claim_id": "CL-104",
+      "claim": "Independent database observations weaken the database-server exhaustion hypothesis.",
+      "status": "supported",
+      "evidence_ids": ["D0001", "D0002"]
+    },
+    {
+      "claim_id": "CL-105",
+      "claim": "Prolonged connection ownership contributed to application-pool exhaustion.",
+      "status": "strongly_supported",
+      "evidence_ids": [
+        "A0101",
+        "A0106",
+        "A0201",
+        "A0206",
+        "A0301",
+        "A0306",
+        "A0401",
+        "A0406",
+        "A0501",
+        "A0601"
+      ]
+    },
+    {
+      "claim_id": "CL-106",
+      "claim": "The supplied recovery observations are consistent with removal of the inventory delay.",
+      "status": "supported",
+      "evidence_ids": [
+        "C0002",
+        "I0501",
+        "A0702",
+        "G0701"
+      ]
+    }
+  ],
+  "root_cause_confirmed": false,
+  "proposed_actions": [
+    {
+      "action_type": "read_only_query",
+      "description": "Examine a larger request population and dependency timing."
+    },
+    {
+      "action_type": "request_human_review",
+      "description": "Review configuration restoration and connection-ownership redesign."
+    }
+  ]
+}

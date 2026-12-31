@@ -1,0 +1,3 @@
+{"timestamp":"2025-11-09T02:17:03.000Z","host":"orders-prod-02","event":"service_stopped","service":"veriqta-log-forwarder.service","outcome":"success"}
+{"timestamp":"2025-11-09T02:18:10.000Z","host":"orders-prod-02","event":"process_started","principal":"deploy","pid":24302,"parent_pid":24221,"executable":"/usr/bin/python3","session_id":"sess-02001"}
+{"timestamp":"2025-11-09T02:19:00.000Z","host":"orders-prod-02","event":"socket_observed","pid":24302,"source_ip":"10.20.4.12","source_port":43812,"destination_ip":"192.0.2.80","destination_port":443,"state":"ESTABLISHED"}

@@ -1,0 +1,44 @@
+
+{
+  "mappings": {
+    "properties": {
+      "@timestamp": {
+        "type": "date"
+      },
+      "request_id": {
+        "type": "keyword"
+      },
+      "service": {
+        "properties": {
+          "name": {
+            "type": "keyword"
+          }
+        }
+      },
+      "log": {
+        "properties": {
+          "level": {
+            "type": "keyword"
+          }
+        }
+      },
+      "message": {
+        "type": "text"
+      },
+      "http": {
+        "properties": {
+          "response": {
+            "properties": {
+              "status_code": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      },
+      "duration_ms": {
+        "type": "long"
+      }
+    }
+  }
+}

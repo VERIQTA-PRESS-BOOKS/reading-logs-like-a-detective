@@ -1,0 +1,9 @@
+{"timestamp":"2025-11-03T09:39:48.000Z","event":"database_connection_acquired","request_id":"req-15990","connection_id":"conn-01","backend_pid":4101}
+{"timestamp":"2025-11-03T09:39:48.010Z","event":"transaction_started","request_id":"req-15990","backend_pid":4101}
+{"timestamp":"2025-11-03T09:39:48.020Z","event":"inventory_update_completed","request_id":"req-15990","backend_pid":4101,"product_id":"PRODUCT-001"}
+{"timestamp":"2025-11-03T09:39:48.030Z","event":"external_authorization_started","request_id":"req-15990","dependency":"payment-service"}
+{"timestamp":"2025-11-03T09:41:55.100Z","event":"database_connection_acquired","request_id":"req-15991","connection_id":"conn-02","backend_pid":4102}
+{"timestamp":"2025-11-03T09:41:55.110Z","event":"inventory_update_started","request_id":"req-15991","backend_pid":4102,"product_id":"PRODUCT-001"}
+{"timestamp":"2025-11-03T09:42:00.102Z","event":"request_received","request_id":"req-16001"}
+{"timestamp":"2025-11-03T09:42:02.104Z","event":"database_pool_timeout","request_id":"req-16001","timeout_ms":2000}
+{"timestamp":"2025-11-03T09:42:02.106Z","event":"request_completed","request_id":"req-16001","status":503}

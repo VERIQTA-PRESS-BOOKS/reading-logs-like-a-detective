@@ -1,0 +1,23 @@
+Incident: VQ-INC-003
+Environment: Simulated production
+orders-api-a: version 2.8.0
+orders-api-b: version 2.9.0
+Each application instance has a separate
+database connection pool of capacity 3.
+The application framework maps pool acquisition
+timeouts to HTTP 503.
+The application handler maps inventory response
+timeouts to HTTP 502.
+The database is shared by both application instances.
+The diagnostic database connection uses a separate
+authorized session, bypassing the application pool.
+Pool acquisition and release records are expected
+for instrumented ownership changes.
+The supplied source excerpt represents the relevant
+resource-management path in revision 2.9.0.
+All timestamps use UTC. Cross-source clock accuracy
+has not been independently verified.
+Inventory server-side records are not supplied.
+The original cause of inventory response timeouts
+is not established.
+All evidence is synthetic and selected for this lab.

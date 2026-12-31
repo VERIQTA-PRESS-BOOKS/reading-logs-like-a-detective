@@ -1,0 +1,12 @@
+{
+  "evidence_id": "E21031",
+  "environment": "production",
+  "service": "inventory-service",
+  "timestamp": "2025-11-12T09:41:58.100Z",
+  "request_id": "req-hold-018",
+  "source_file": "inventory.jsonl",
+  "source_line": 18,
+  "access_classification": "internal",
+  "embedding_model": "configured-embedding-model",
+  "index_version": "incident-index-v1"
+}

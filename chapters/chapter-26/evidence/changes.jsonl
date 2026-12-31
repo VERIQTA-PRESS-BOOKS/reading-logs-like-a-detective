@@ -1,2 +1,0 @@
-{"change": "risk_client_retry_policy", "component": "payment-api", "environment": "prod", "event": "release_record", "event_id": "chg-2601", "revision": "rev-2603", "scope": "release_note_only", "source": "change-registry", "time": "2026-10-14T14:00:00.000Z"}
-{"environment": "prod", "event": "action_lookup", "event_id": "chg-2602", "result": "no_matching_manual_action", "scope": "registered_actions_between_14:05_and_14:06:15", "source": "change-registry", "time": "2026-10-14T14:06:15.000Z"}

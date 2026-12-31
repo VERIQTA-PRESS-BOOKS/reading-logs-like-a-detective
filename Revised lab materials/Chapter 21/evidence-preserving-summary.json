@@ -1,0 +1,21 @@
+{
+  "summary_id": "SUM-21001",
+  "source": "orders-api",
+  "event": "database_pool_acquire_timeout",
+  "record_count": 5,
+  "first_observed": "2025-11-12T09:42:00.500Z",
+  "last_observed": "2025-11-12T09:42:01.300Z",
+  "evidence_ids": [
+    "E21001",
+    "E21002",
+    "E21003",
+    "E21004",
+    "E21005"
+  ],
+  "observation": "Five pool acquisition timeouts were recorded.",
+  "limitations": [
+    "Only selected application errors were summarized.",
+    "Connection ownership was not examined.",
+    "Database server capacity was not examined."
+  ]
+}

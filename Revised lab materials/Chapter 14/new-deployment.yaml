@@ -1,0 +1,7 @@
+services:
+  orders-api:
+    image: orders-api:3.4.0
+    user: "10001:10001"
+
+    volumes:
+      - /srv/orders-data:/var/lib/orders

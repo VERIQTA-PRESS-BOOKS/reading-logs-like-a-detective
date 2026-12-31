@@ -1,0 +1,4 @@
+order_id,request_id,correlation_id,product_id,quantity,created_at
+ORD-8801,req-8801,checkout-4501,PRODUCT-101,1,2025-10-22T11:20:01.116Z
+ORD-8804,req-8804,checkout-4501,PRODUCT-101,1,2025-10-22T11:20:03.116Z
+ORD-8805,req-8805,checkout-4505,PRODUCT-202,2,2025-10-22T11:20:04.111Z

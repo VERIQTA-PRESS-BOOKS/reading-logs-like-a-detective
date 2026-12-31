@@ -1,0 +1,6 @@
+{"ts":"2025-10-15T09:16:30.000Z","source":"database-monitor","event":"connection_snapshot","total_connections":80,"max_connections":100}
+{"ts":"2025-10-15T09:17:03.200Z","source":"database-monitor","event":"connection_snapshot","total_connections":84,"max_connections":100}
+{"ts":"2025-10-15T09:17:05.000Z","source":"db-diagnostic","origin":"orders-api-b","event":"new_connection","result":"accepted"}
+{"ts":"2025-10-15T09:17:05.010Z","source":"db-diagnostic","origin":"orders-api-b","event":"query_completed","query":"SELECT 1","result":"success","duration_ms":10}
+{"ts":"2025-10-15T09:17:06.000Z","source":"database-monitor","event":"session_snapshot","application_name":"orders-api-b","sessions":3,"state":"idle"}
+{"ts":"2025-10-15T09:17:10.000Z","source":"database-monitor","event":"connection_snapshot","total_connections":83,"max_connections":100}

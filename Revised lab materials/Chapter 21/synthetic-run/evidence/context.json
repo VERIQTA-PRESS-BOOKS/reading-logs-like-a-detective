@@ -1,0 +1,17 @@
+{
+  "incident_id": "VQ-INC-021",
+  "synthetic": true,
+  "timezone": "UTC",
+  "application_pool_capacity": 4,
+  "database_max_connections": 200,
+  "application_dependency_timeout_ms": 8000,
+  "application_pool_timeout_ms": 500,
+  "application_design": "A database connection remains checked out while the application waits for inventory.",
+  "limitations": [
+    "Selected incident records only",
+    "No independent clock-offset measurements",
+    "No complete database query history",
+    "No verified database backend PID mapping",
+    "Constructed recovery observations"
+  ]
+}

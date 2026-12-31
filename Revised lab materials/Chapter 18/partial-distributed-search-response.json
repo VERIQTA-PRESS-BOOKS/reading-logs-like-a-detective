@@ -1,0 +1,17 @@
+{
+  "took": 1250,
+  "timed_out": false,
+  "_shards": {
+    "total": 24,
+    "successful": 20,
+    "skipped": 0,
+    "failed": 4
+  },
+  "hits": {
+    "total": {
+      "value": 318,
+      "relation": "eq"
+    },
+    "hits": []
+  }
+}

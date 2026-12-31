@@ -1,0 +1,36 @@
+Incident: VQ-INC-010
+Environment: Synthetic production order platform
+
+Observation period:
+2025-10-26 11:41:50 UTC to 11:42:11 UTC
+
+Architecture:
+- One affected orders-api instance.
+- Local PostgreSQL connection pool capacity: 4.
+- Connection acquisition timeout: 500 ms.
+- Inventory client read timeout: 8000 ms.
+- Gateway permits the modeled 8-second application wait.
+- Independent database monitor uses a separate connection.
+
+Evidence semantics:
+- Gateway records represent selected terminal HTTP outcomes.
+- Application records represent selected execution events.
+- PostgreSQL records are normalized monitoring observations.
+- Inventory completion status represents handler outcome.
+- Request IDs identify individual HTTP attempts.
+- Operation IDs identify original client operations.
+- Retry evidence covers three selected original operations.
+
+Source provenance:
+- orders_handler.py represents the affected implementation
+  pattern in this teaching fixture.
+
+Limitations:
+- No persisted order snapshot is supplied.
+- No packet capture is supplied.
+- No complete workload population is supplied.
+- No direct connection-ID-to-PostgreSQL-PID mapping is supplied.
+- No configuration approval or audit history is supplied.
+- Cross-host clock uncertainty is omitted in this fixture.
+
+All records are constructed training evidence.

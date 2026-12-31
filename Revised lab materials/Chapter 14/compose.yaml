@@ -1,0 +1,39 @@
+name: veriqta-container14
+
+services:
+  orders-api:
+    build:
+      context: .
+
+    image: veriqta-container14:lab
+
+    user: "10001:10001"
+
+    restart: "on-failure:3"
+
+    ports:
+      - "127.0.0.1:8084:8000"
+
+    volumes:
+      - type: bind
+        source: ./storage
+        target: /var/lib/orders
+
+    mem_limit: 128m
+
+    pids_limit: 64
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >
+          import urllib.request;
+          urllib.request.urlopen(
+              'http://127.0.0.1:8000/health/ready',
+              timeout=2
+          ).read()
+      interval: 5s
+      timeout: 3s
+      retries: 3

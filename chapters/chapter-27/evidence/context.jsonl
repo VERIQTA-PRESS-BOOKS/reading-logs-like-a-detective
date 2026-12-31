@@ -1,3 +1,0 @@
-{"change": "observability-field-renaming", "component": "fulfillment-worker", "environment": "prod", "event": "release_record", "event_id": "ctx-2701", "revision": "rev-27c", "scope": "change_registry", "source": "context", "time": "2026-10-14T10:18:00.000Z"}
-{"environment": "prod", "event": "alert_fired", "event_id": "ctx-2702", "rule": "fulfillment_pending_threshold", "scope": "multi_tenant_sample", "source": "context", "time": "2026-10-14T10:21:00.000Z"}
-{"coverage": "partial_worker_logs", "environment": "prod", "event": "audit_query", "event_id": "ctx-2703", "query": "fulfillment_worker_errors", "returned_count": 0, "source": "context", "time": "2026-10-14T10:22:30.000Z"}

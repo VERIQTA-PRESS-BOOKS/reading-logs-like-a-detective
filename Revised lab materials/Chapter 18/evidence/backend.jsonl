@@ -1,0 +1,6 @@
+{"timestamp":"2025-11-09T09:10:50.000Z","node":"data-01","event":"disk_watermark_exceeded","disk_used_percent":97,"configured_flood_stage_percent":95}
+{"timestamp":"2025-11-09T09:10:52.000Z","index":"logs-prod-eu-2-000042","event":"write_block_enabled","reason":"disk_flood_stage"}
+{"timestamp":"2025-11-09T09:11:01.000Z","index":"logs-prod-eu-2-000042","event":"bulk_write_rejected","http_status":429,"error_type":"cluster_block_exception"}
+{"timestamp":"2025-11-09T09:13:40.000Z","node":"data-01","event":"approved_storage_capacity_increased","previous_capacity_gb":500,"current_capacity_gb":650}
+{"timestamp":"2025-11-09T09:13:55.000Z","node":"data-01","event":"disk_utilization_observed","disk_used_percent":75}
+{"timestamp":"2025-11-09T09:14:00.000Z","index":"logs-prod-eu-2-000042","event":"write_block_cleared","reason":"disk_pressure_resolved"}

@@ -1,0 +1,75 @@
+
+name: veriqta-observability19
+
+services:
+  defective:
+    build: ./application
+    image: veriqta-observability19:lab
+    environment:
+      LAB_MODE: defective
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+    ports:
+      - "127.0.0.1:19081:8000"
+    depends_on:
+      - otel-collector
+    mem_limit: 256m
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).read()"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+  corrected:
+    image: veriqta-observability19:lab
+    environment:
+      LAB_MODE: corrected
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+    ports:
+      - "127.0.0.1:19082:8000"
+    depends_on:
+      - otel-collector
+    mem_limit: 256m
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).read()"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+  prometheus:
+    image: prom/prometheus:v3.2.1
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=24h
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "127.0.0.1:19090:9090"
+    mem_limit: 512m
+
+  grafana:
+    image: grafana/grafana:11.5.2
+    ports:
+      - "127.0.0.1:19300:3000"
+    mem_limit: 512m
+
+  otel-collector:
+    image: otel/opentelemetry-collector:0.122.1
+    command:
+      - --config=/etc/otelcol/config.yaml
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+    depends_on:
+      - jaeger
+    mem_limit: 256m
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.67.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports:
+      - "127.0.0.1:19686:16686"
+    mem_limit: 512m

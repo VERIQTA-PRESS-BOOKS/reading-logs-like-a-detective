@@ -1,0 +1,29 @@
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "77de9100-3ac4-4a24-9010-200000000001",
+  "stage": "ResponseComplete",
+  "verb": "get",
+  "user": {
+    "username": "system:serviceaccount:reports:report-worker",
+    "groups": [
+      "system:serviceaccounts",
+      "system:serviceaccounts:reports",
+      "system:authenticated"
+    ]
+  },
+  "sourceIPs": [
+    "10.244.2.17"
+  ],
+  "objectRef": {
+    "resource": "secrets",
+    "namespace": "production",
+    "name": "orders-database"
+  },
+  "responseStatus": {
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2025-11-09T06:10:01.100Z",
+  "stageTimestamp": "2025-11-09T06:10:01.104Z"
+}

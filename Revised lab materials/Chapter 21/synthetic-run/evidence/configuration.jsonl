@@ -1,0 +1,2 @@
+{"evidence_id":"C0001","timestamp":"2025-11-12T09:41:30.000Z","environment":"production","service":"inventory-service","event":"configuration_applied","level":"INFO","configuration_version":"inv-config-42","setting":"processing_delay_ms","previous_value":0,"new_value":10000,"change_id":"CHG-2118"}
+{"evidence_id":"C0002","timestamp":"2025-11-12T09:42:09.500Z","environment":"production","service":"inventory-service","event":"configuration_restored","level":"INFO","configuration_version":"inv-config-41","setting":"processing_delay_ms","previous_value":10000,"new_value":0}

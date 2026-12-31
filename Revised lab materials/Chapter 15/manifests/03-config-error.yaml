@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: config-demo
+  namespace: veriqta-lab15
+
+spec:
+  automountServiceAccountToken: false
+
+  containers:
+    - name: application
+      image: veriqta-k8s-lab:15.0
+      imagePullPolicy: Never
+
+      env:
+        - name: APP_MODE
+          value: require-config
+
+        - name: REDIS_HOST
+          valueFrom:
+            configMapKeyRef:
+              name: lab-config
+              key: REDIS_HOST
+
+      resources:
+        limits:
+          memory: 64Mi
+          cpu: 250m

@@ -1,0 +1,23 @@
+{
+  "observed_at": "2025-11-09T09:12:10Z",
+  "query_scope": {
+    "cluster": "prod-eu-2",
+    "service": "orders-api",
+    "level": "ERROR",
+    "from": "2025-11-09T09:10:00Z",
+    "to": "2025-11-09T09:12:10Z"
+  },
+  "timed_out": false,
+  "_shards": {
+    "total": 6,
+    "successful": 6,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 0,
+      "relation": "eq"
+    },
+    "hits": []
+  }
+}

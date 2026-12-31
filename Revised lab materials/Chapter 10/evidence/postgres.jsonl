@@ -1,0 +1,8 @@
+{"timestamp":"2025-10-26T11:41:50.000Z","event":"database_probe_completed","observer":"independent-monitor","result":"success","duration_ms":4}
+{"timestamp":"2025-10-26T11:42:01.100Z","event":"database_probe_completed","observer":"independent-monitor","result":"success","duration_ms":4}
+{"timestamp":"2025-10-26T11:42:01.200Z","event":"connection_capacity_observed","connections":24,"max_connections":100}
+{"timestamp":"2025-10-26T11:42:01.300Z","event":"session_snapshot","pid":4101,"application_name":"orders-api","state":"idle in transaction","wait_event_type":"Client","wait_event":"ClientRead"}
+{"timestamp":"2025-10-26T11:42:01.300Z","event":"session_snapshot","pid":4102,"application_name":"orders-api","state":"idle in transaction","wait_event_type":"Client","wait_event":"ClientRead"}
+{"timestamp":"2025-10-26T11:42:01.300Z","event":"session_snapshot","pid":4103,"application_name":"orders-api","state":"idle in transaction","wait_event_type":"Client","wait_event":"ClientRead"}
+{"timestamp":"2025-10-26T11:42:01.300Z","event":"session_snapshot","pid":4104,"application_name":"orders-api","state":"idle in transaction","wait_event_type":"Client","wait_event":"ClientRead"}
+{"timestamp":"2025-10-26T11:42:08.000Z","event":"database_probe_completed","observer":"independent-monitor","result":"success","duration_ms":5}

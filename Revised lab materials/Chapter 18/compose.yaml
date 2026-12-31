@@ -1,0 +1,18 @@
+
+name: veriqta-logging18
+
+services:
+  loki:
+    image: grafana/loki:3.5.0
+    command:
+      - -config.file=/etc/loki/loki-config.yaml
+
+    ports:
+      - "127.0.0.1:13100:3100"
+
+    volumes:
+      - ./loki-config.yaml:/etc/loki/loki-config.yaml:ro
+      - loki-data:/loki
+
+volumes:
+  loki-data:

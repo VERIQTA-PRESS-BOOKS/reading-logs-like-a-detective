@@ -1,0 +1,7 @@
+http_request_duration_seconds_bucket{le="0.1"} 500
+http_request_duration_seconds_bucket{le="0.5"} 900
+http_request_duration_seconds_bucket{le="1"} 950
+http_request_duration_seconds_bucket{le="2"} 990
+http_request_duration_seconds_bucket{le="+Inf"} 1000
+http_request_duration_seconds_count 1000
+http_request_duration_seconds_sum 310.5

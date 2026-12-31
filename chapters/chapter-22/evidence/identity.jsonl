@@ -1,3 +1,0 @@
-{"account_id":"analyst-07","environment":"prod","event_id":"id-01","kind":"login_failed","reason":"incorrect_password","source":"identity","source_ip":"198.51.100.84","time":"2026-10-14T10:11:00.000Z"}
-{"account_id":"analyst-07","auth_method":"password+webauthn","environment":"prod","event_id":"id-02","kind":"login_success","mfa_result":"success","session_id":"sess-4a","source":"identity","source_ip":"198.51.100.84","time":"2026-10-14T10:11:20.000Z"}
-{"account_id":"analyst-07","actor_id":"security-operator","environment":"prod","event_id":"id-03","kind":"session_revoked","reason":"security-review","session_id":"sess-4a","source":"identity","time":"2026-10-14T10:14:30.000Z"}

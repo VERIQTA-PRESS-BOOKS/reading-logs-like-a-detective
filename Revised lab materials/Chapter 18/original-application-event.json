@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-09T09:11:04.107Z",
+  "level": "ERROR",
+  "service": "orders-api",
+  "event": "dependency_timeout",
+  "request_id": "req-18001",
+  "dependency": "inventory-api",
+  "timeout_ms": 2000
+}

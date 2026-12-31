@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: image-demo
+  namespace: veriqta-lab15
+
+spec:
+  automountServiceAccountToken: false
+
+  containers:
+    - name: application
+      image: registry.invalid/veriqta/orders-api:15.0
+      imagePullPolicy: Always
+
+      resources:
+        limits:
+          memory: 64Mi
+          cpu: 250m

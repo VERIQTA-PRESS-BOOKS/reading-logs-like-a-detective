@@ -1,0 +1,21 @@
+{
+  "environment": "production",
+  "cluster": "prod-eu-2",
+  "orders_api": {
+    "inventory_timeout_ms": 2000
+  },
+  "inventory_api": {
+    "normal_artificial_delay_ms": 0,
+    "incident_artificial_delay_ms": 3000
+  },
+  "collector": {
+    "normalized_buffer_capacity_records": 10000,
+    "discard_policy": "discard_oldest_when_capacity_exceeded",
+    "persistent_buffering": true
+  },
+  "logging_backend": {
+    "write_alias": "logs-prod-eu-2-write",
+    "active_index": "logs-prod-eu-2-000042",
+    "flood_stage_percent": 95
+  }
+}

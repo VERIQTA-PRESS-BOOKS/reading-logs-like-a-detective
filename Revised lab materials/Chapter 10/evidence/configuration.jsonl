@@ -1,0 +1,2 @@
+{"timestamp":"2025-10-26T11:41:55.000Z","service":"inventory","event":"configuration_activated","revision":"inventory-policy-v4","previous_revision":"inventory-policy-v3","artificial_delay_enabled":true,"artificial_delay_ms":10000}
+{"timestamp":"2025-10-26T11:42:09.500Z","service":"inventory","event":"configuration_activated","revision":"inventory-policy-v3","previous_revision":"inventory-policy-v4","artificial_delay_enabled":false,"artificial_delay_ms":0}

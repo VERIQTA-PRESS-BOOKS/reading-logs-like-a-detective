@@ -1,0 +1,7 @@
+{"timestamp":"2025-11-09T09:11:01.000Z","collector":"fluent-bit-7m2kp","cluster":"prod-eu-2","event":"export_rejected","http_status":429,"error_type":"cluster_block_exception","destination":"logs-prod-eu-2-write"}
+{"timestamp":"2025-11-09T09:11:01.100Z","collector":"fluent-bit-7m2kp","event":"retry_scheduled"}
+{"timestamp":"2025-11-09T09:12:00.000Z","collector":"fluent-bit-7m2kp","event":"buffer_pressure","occupancy_percent":95}
+{"timestamp":"2025-11-09T09:12:30.000Z","collector":"fluent-bit-7m2kp","event":"records_discarded","reason":"output_storage_limit","count":4000}
+{"timestamp":"2025-11-09T09:14:00.100Z","collector":"fluent-bit-7m2kp","event":"export_resumed"}
+{"timestamp":"2025-11-09T09:14:02.000Z","collector":"fluent-bit-7m2kp","event":"selected_batch_delivered","event_ids":["evt-006","evt-007","evt-008","evt-009","evt-010","evt-011"]}
+{"timestamp":"2025-11-09T09:15:00.000Z","collector":"fluent-bit-7m2kp","event":"buffer_drained"}

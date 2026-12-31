@@ -1,0 +1,9 @@
+observed_at,pid,application_name,state,wait_event_type,wait_event
+2025-11-03T09:42:02.000Z,4101,orders-api,idle in transaction,Client,ClientRead
+2025-11-03T09:42:02.000Z,4102,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4103,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4104,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4105,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4106,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4107,orders-api,active,Lock,transactionid
+2025-11-03T09:42:02.000Z,4108,orders-api,active,Lock,transactionid

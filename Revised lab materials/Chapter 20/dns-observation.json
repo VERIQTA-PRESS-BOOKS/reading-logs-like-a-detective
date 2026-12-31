@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-11-09T02:18:12Z",
+  "source_ip": "10.20.4.12",
+  "query_name": "transfer.example.net",
+  "query_type": "A",
+  "response_code": "NOERROR",
+  "answers": [
+    "192.0.2.80"
+  ]
+}

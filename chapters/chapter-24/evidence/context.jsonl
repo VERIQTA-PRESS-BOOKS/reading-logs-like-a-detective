@@ -1,2 +1,0 @@
-{"component":"inventory-cache","environment":"prod","event":"capacity_warning","event_id":"ctx-2401","operation_id":"refresh-24","queue_depth":30,"scope":"background-refresh","source":"inventory-service","time":"2026-10-14T09:04:22.000Z"}
-{"environment":"prod","event":"connection_check","event_id":"ctx-2402","instance":"veriqta-db-01","outcome":"success","scope":"one_probe","source":"postgres","time":"2026-10-14T09:04:26.000Z"}

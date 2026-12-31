@@ -1,0 +1,15 @@
+{"timestamp":"2025-11-04T10:14:40.100Z","service":"orders-api","event":"dependency_request_started","request_id":"req-16998","dependency":"payment-api"}
+{"timestamp":"2025-11-04T10:14:40.220Z","service":"orders-api","event":"dependency_request_completed","request_id":"req-16998","status":200}
+{"timestamp":"2025-11-04T10:15:00.100Z","service":"orders-api","event":"request_received","request_id":"req-17001"}
+{"timestamp":"2025-11-04T10:15:00.110Z","service":"orders-api","event":"dependency_request_started","request_id":"req-17001","dependency":"payment-api"}
+{"timestamp":"2025-11-04T10:15:03.112Z","service":"orders-api","event":"dependency_connection_failed","request_id":"req-17001","error_type":"ConnectTimeout","timeout_ms":3000}
+{"timestamp":"2025-11-04T10:15:03.115Z","service":"orders-api","event":"request_completed","request_id":"req-17001","status":503}
+{"timestamp":"2025-11-04T10:15:05.100Z","service":"orders-api","event":"dependency_request_started","request_id":"req-17002","dependency":"payment-api"}
+{"timestamp":"2025-11-04T10:15:08.102Z","service":"orders-api","event":"dependency_connection_failed","request_id":"req-17002","error_type":"ConnectTimeout","timeout_ms":3000}
+{"timestamp":"2025-11-04T10:15:08.105Z","service":"orders-api","event":"request_completed","request_id":"req-17002","status":503}
+{"timestamp":"2025-11-04T10:16:00.100Z","service":"payment-api","event":"health_check_completed","status":200}
+{"timestamp":"2025-11-04T10:17:00.100Z","service":"payment-api","event":"health_check_completed","status":200}
+{"timestamp":"2025-11-04T10:18:02.100Z","service":"orders-api","event":"dependency_request_started","request_id":"req-17003","dependency":"payment-api"}
+{"timestamp":"2025-11-04T10:18:02.240Z","service":"payment-api","event":"authorization_completed","request_id":"req-17003","status":200}
+{"timestamp":"2025-11-04T10:18:02.245Z","service":"orders-api","event":"dependency_request_completed","request_id":"req-17003","status":200}
+{"timestamp":"2025-11-04T10:18:02.250Z","service":"orders-api","event":"request_completed","request_id":"req-17003","status":201}

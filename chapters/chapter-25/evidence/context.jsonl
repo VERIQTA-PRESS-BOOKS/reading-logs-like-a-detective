@@ -1,3 +1,0 @@
-{"checks":"local_process_only","environment":"prod","event":"health_probe","event_id":"ctx-2501","instance":"billing-api-2","probe":"/ready","service":"billing-api","source":"context","status":200,"time":"2026-10-14T02:14:22.000Z"}
-{"environment":"prod","event":"payment_success","event_id":"ctx-2502","operation_id":"payment-2502","service":"payment-service","source":"context","status":200,"time":"2026-10-14T02:14:25.000Z"}
-{"environment":"prod","event":"dns_test","event_id":"ctx-2503","qname":"tax.internal.veriqta.example","rcode":"NOERROR","scope":"one_later_query","service":"diag-worker","source":"context","time":"2026-10-14T02:16:22.000Z"}

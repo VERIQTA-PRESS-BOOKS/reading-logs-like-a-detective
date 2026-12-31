@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-11-09T04:22:10Z",
+  "event": "sign_in_succeeded",
+  "principal": "operations-user@example.com",
+  "application": "cloud-management",
+  "source_ip": "198.51.100.91",
+  "device_managed": false,
+  "mfa_result": "satisfied",
+  "access_policy_result": "allowed",
+  "session_id": "identity-2041"
+}

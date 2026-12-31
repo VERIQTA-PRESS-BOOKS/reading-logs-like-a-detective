@@ -1,5 +1,0 @@
-# Separate companion solution — Chapter 19
-
-Guided: Caller sent att-1 at .010, timed out at .410 after 400ms, initiated retry at .430 and sent att-2 at .450. Inventory reported reservation A commit acknowledgement at .200 and B at .570, under distinct tenant-scoped idempotency keys. Server attempted response write for att-1 at .540; client never logged usable first-attempt receipt within the deadline. Caller reports att-2 response at .610. Source reports support two effects; independent authoritative current inventory state, reason for delay, and key-change code path are unestablished.
-
-Independent: Fictional broker accepted and delivered msg-1917; d1 deadline elapsed and d2 was redelivered. The worker reported one shipment creation and an idempotency replay, but no authoritative durable shipment-state inspection exists. ack_sent does not prove broker acceptance; completion_published does not prove checkout received the event. Different trace IDs may be intentional new tracing with span links or a propagation problem; there is insufficient evidence to choose. Pricing context shares the order ID but not the fulfillment message identity.

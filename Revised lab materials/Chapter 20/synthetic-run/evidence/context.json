@@ -1,0 +1,19 @@
+{
+  "incident_id": "VQ-INC-020",
+  "synthetic": true,
+  "timezone": "UTC",
+  "expected_deploy_source": "10.20.1.15",
+  "expected_deploy_session": "automation",
+  "maintenance_window_utc": "06:00-22:00",
+  "baseline_exceptions": [
+    "baseline-2000 is an approved automated job"
+  ],
+  "limitations": [
+    "No captured network payload",
+    "No verified database client process mapping",
+    "No credential acquisition evidence",
+    "No independent link between failed SSH attempts and successful login",
+    "No independent clock synchronization measurements",
+    "Normalized teaching records, not native product exports"
+  ]
+}

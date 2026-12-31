@@ -1,0 +1,30 @@
+Environment: Synthetic production order platform
+
+Affected request: req-8801
+
+Correlation semantics:
+  correlation_id identifies a logical checkout submission.
+  Repeated attempts for the same checkout retain this ID.
+  Each checkout is intended to create one order.
+
+Database:
+  Audit records are instrumented transaction observations.
+  The orders snapshot was collected after the incident.
+  Snapshot created_at values represent transaction start.
+
+Messaging:
+  Redis list-based notification processing.
+  No durable consumer acknowledgement.
+  No application-level idempotency protection.
+
+Time:
+  Application and audit timestamps use UTC.
+  Gateway timestamps have second-level precision.
+  Historical cross-host clock accuracy is not verified.
+
+Evidence limitations:
+  No Redis server-side records supplied.
+  No packet capture supplied.
+  Trace export contains selected spans only.
+  Worker evidence does not establish external delivery.
+  No guarantee that every event was retained.

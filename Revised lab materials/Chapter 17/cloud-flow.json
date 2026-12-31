@@ -1,0 +1,13 @@
+{
+  "start": "2025-11-04T13:00:00Z",
+  "end": "2025-11-04T13:01:00Z",
+  "source_ip": "10.20.3.18",
+  "destination_ip": "10.20.4.28",
+  "source_port": 49180,
+  "destination_port": 8443,
+  "protocol": 6,
+  "action": "REJECT",
+  "packets": 3,
+  "bytes": 180,
+  "interface_id": "eni-example-001"
+}

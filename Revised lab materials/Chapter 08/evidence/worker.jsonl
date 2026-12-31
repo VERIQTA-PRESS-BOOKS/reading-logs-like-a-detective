@@ -1,0 +1,5 @@
+{"timestamp":"2025-10-22T11:20:01.155Z","level":"WARN","service":"notification-worker","event":"queue_connection_failed","error_type":"ConnectionError"}
+{"timestamp":"2025-10-22T11:20:03.180Z","level":"INFO","service":"notification-worker","event":"notification_received","event_id":"evt-8804","order_id":"ORD-8804"}
+{"timestamp":"2025-10-22T11:20:03.280Z","level":"INFO","service":"notification-worker","event":"notification_processed","event_id":"evt-8804","order_id":"ORD-8804"}
+{"timestamp":"2025-10-22T11:20:04.170Z","level":"INFO","service":"notification-worker","event":"notification_received","event_id":"evt-8805","order_id":"ORD-8805"}
+{"timestamp":"2025-10-22T11:20:04.270Z","level":"INFO","service":"notification-worker","event":"notification_processed","event_id":"evt-8805","order_id":"ORD-8805"}

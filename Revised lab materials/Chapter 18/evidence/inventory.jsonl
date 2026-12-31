@@ -1,0 +1,10 @@
+{"timestamp":"2025-11-09T09:10:55.000Z","service":"inventory-api","cluster":"prod-eu-2","event":"configuration_updated","revision":"inv-62","artificial_delay_ms":3000}
+{"timestamp":"2025-11-09T09:11:02.110Z","service":"inventory-api","request_id":"req-18001","event":"reservation_validation_started"}
+{"timestamp":"2025-11-09T09:11:05.130Z","service":"inventory-api","request_id":"req-18001","event":"reservation_validation_completed","duration_ms":3020,"result":"available"}
+{"timestamp":"2025-11-09T09:11:04.215Z","service":"inventory-api","request_id":"req-18002","event":"reservation_validation_started"}
+{"timestamp":"2025-11-09T09:11:07.235Z","service":"inventory-api","request_id":"req-18002","event":"reservation_validation_completed","duration_ms":3020,"result":"available"}
+{"timestamp":"2025-11-09T09:11:06.318Z","service":"inventory-api","request_id":"req-18003","event":"reservation_validation_started"}
+{"timestamp":"2025-11-09T09:11:09.338Z","service":"inventory-api","request_id":"req-18003","event":"reservation_validation_completed","duration_ms":3020,"result":"available"}
+{"timestamp":"2025-11-09T09:15:55.000Z","service":"inventory-api","cluster":"prod-eu-2","event":"configuration_restored","revision":"inv-63","artificial_delay_ms":0}
+{"timestamp":"2025-11-09T09:16:02.020Z","service":"inventory-api","request_id":"req-18005","event":"reservation_validation_started"}
+{"timestamp":"2025-11-09T09:16:02.090Z","service":"inventory-api","request_id":"req-18005","event":"reservation_validation_completed","duration_ms":70,"result":"available"}

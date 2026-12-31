@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-11-09T02:16:08.120Z",
+  "event": "authentication_succeeded",
+  "principal": "deploy",
+  "authentication_method": "public_key",
+  "source_ip": "198.51.100.24",
+  "target": "orders-prod-02",
+  "session_id": "sess-02001",
+  "outcome": "success"
+}

@@ -1,8 +1,0 @@
-{"environment": "prod", "event": "risk_request_accepted", "event_id": "risk-ev-2601", "operation_id": "batch-2601", "risk_request_id": "risk-2601", "source": "risk-service", "time": "2026-10-14T14:06:09.120Z"}
-{"environment": "prod", "event": "risk_request_accepted", "event_id": "risk-ev-2602", "operation_id": "batch-2602", "risk_request_id": "risk-2602", "source": "risk-service", "time": "2026-10-14T14:06:09.140Z"}
-{"environment": "prod", "event": "risk_request_accepted", "event_id": "risk-ev-2603", "operation_id": "batch-2603", "risk_request_id": "risk-2603", "source": "risk-service", "time": "2026-10-14T14:06:09.160Z"}
-{"environment": "prod", "event": "risk_request_accepted", "event_id": "risk-ev-2604", "operation_id": "batch-2604", "risk_request_id": "risk-2604", "source": "risk-service", "time": "2026-10-14T14:06:09.180Z"}
-{"environment": "prod", "event": "risk_response_sent", "event_id": "risk-ev-2605", "operation_id": "batch-2601", "risk_request_id": "risk-2601", "source": "risk-service", "status": 200, "time": "2026-10-14T14:06:13.800Z"}
-{"environment": "prod", "event": "risk_response_sent", "event_id": "risk-ev-2606", "operation_id": "batch-2602", "risk_request_id": "risk-2602", "source": "risk-service", "status": 200, "time": "2026-10-14T14:06:13.830Z"}
-{"environment": "prod", "event": "risk_response_sent", "event_id": "risk-ev-2607", "operation_id": "batch-2603", "risk_request_id": "risk-2603", "source": "risk-service", "status": 200, "time": "2026-10-14T14:06:13.860Z"}
-{"environment": "prod", "event": "risk_response_sent", "event_id": "risk-ev-2608", "operation_id": "batch-2604", "risk_request_id": "risk-2604", "source": "risk-service", "status": 200, "time": "2026-10-14T14:06:13.900Z"}

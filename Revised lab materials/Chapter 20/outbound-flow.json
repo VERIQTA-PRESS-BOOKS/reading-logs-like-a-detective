@@ -1,0 +1,13 @@
+{
+  "start": "2025-11-09T02:18:14Z",
+  "end": "2025-11-09T02:20:14Z",
+  "source_ip": "10.20.4.12",
+  "source_port": 43812,
+  "destination_ip": "192.0.2.80",
+  "destination_port": 443,
+  "protocol": "TCP",
+  "direction": "egress",
+  "bytes_sent": 188743680,
+  "bytes_received": 245760,
+  "action": "ACCEPT"
+}

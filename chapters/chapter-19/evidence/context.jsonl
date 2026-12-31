@@ -1,2 +1,0 @@
-{"event":"health_ok","operation_id":"health-probe","order_id":"none","source":"inventory","time":"2026-10-14T14:22:00.300Z"}
-{"attempt_id":"att-1","event":"reservation_committed","idempotency_key":"reserve-1901-A","operation_id":"op-unrelated","order_id":"ORD-other","request_fingerprint":"reserve:ORD-1901:sku-7:qty-1","reservation_id":"res-other","source":"inventory","tenant":"tenant-veriqta","time":"2026-10-14T14:22:00.510Z","traceparent":"00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01"}

@@ -1,0 +1,40 @@
+name: veriqta-http13
+
+services:
+  upstream:
+    image: python:3.12-slim
+    user: "65534:65534"
+    command:
+      - python
+      - -u
+      - /lab/server.py
+    volumes:
+      - ./server.py:/lab/server.py:ro
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >
+          import urllib.request;
+          urllib.request.urlopen(
+              'http://127.0.0.1:8000/ok',
+              timeout=2
+          ).read()
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    mem_limit: 128m
+    pids_limit: 64
+
+  gateway:
+    image: nginx:1.28-alpine
+    depends_on:
+      upstream:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8083:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    mem_limit: 128m
+    pids_limit: 128

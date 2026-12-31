@@ -1,2 +1,0 @@
-{"backend_start":"2026-10-14T09:30:00Z","blocked_by":[4210],"event":"blocking_result","pid":4311,"server_id":"veriqta-pg-primary-01","session_id":"671e.10d7","snapshot_id":"snap-018-04","source":"pg_blocking_pids","time":"2026-10-14T09:41:04.000Z"}
-{"backend_start":"2026-10-14T09:30:00Z","blocked_by":[4210],"event":"blocking_result","pid":4312,"server_id":"veriqta-pg-primary-01","session_id":"671e.10d8","snapshot_id":"snap-018-04","source":"pg_blocking_pids","time":"2026-10-14T09:41:04.000Z"}

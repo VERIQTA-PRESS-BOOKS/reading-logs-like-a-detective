@@ -1,0 +1,29 @@
+GET /production-logs-*/_search
+{
+  "size": 100,
+  "track_total_hits": true,
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "term": {
+            "request_id": "req-18001"
+          }
+        },
+        {
+          "range": {
+            "@timestamp": {
+              "gte": "2025-11-09T09:10:00Z",
+              "lt": "2025-11-09T09:20:00Z"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "sort": [
+    {
+      "@timestamp": "asc"
+    }
+  ]
+}

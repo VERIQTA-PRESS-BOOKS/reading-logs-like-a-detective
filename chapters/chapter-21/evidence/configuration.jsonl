@@ -1,2 +1,0 @@
-{"field":"worker_concurrency","instance":"veriqta-worker-02","kind":"config_changed","new_value":1,"old_value":8,"queue":"receipts-priority","revision":"rev-2101","source":"config-audit","time":"2026-10-14T14:01:45.000Z"}
-{"field":"worker_concurrency","instance":"veriqta-worker-02","kind":"effective_config","queue":"receipts-priority","revision":"rev-2101","source":"worker-runtime","time":"2026-10-14T14:02:20.000Z","value":1}

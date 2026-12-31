@@ -1,0 +1,3 @@
+{"timestamp":"2025-11-09T02:30:00.000Z","host":"orders-prod-02","event":"change_review_completed","approved_change_found":false,"reviewed_principal":"deploy","reviewed_session":"sess-02001"}
+{"timestamp":"2025-11-09T02:35:00.000Z","host":"orders-prod-02","event":"account_owner_confirmation","principal":"deploy","reviewed_session":"sess-02001","owner_initiated_activity":false}
+{"timestamp":"2025-11-09T02:40:00.000Z","host":"orders-prod-02","event":"destination_inventory_review","destination_ip":"192.0.2.80","approved_destination_found":false}

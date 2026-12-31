@@ -1,0 +1,8 @@
+{"ts":"2025-10-15T09:16:40.200Z","service":"api-gateway","request_id":"req-7201","upstream":"orders-api-b","method":"POST","path":"/orders","status":502}
+{"ts":"2025-10-15T09:16:48.300Z","service":"api-gateway","request_id":"req-7202","upstream":"orders-api-b","method":"POST","path":"/orders","status":502}
+{"ts":"2025-10-15T09:16:56.400Z","service":"api-gateway","request_id":"req-7203","upstream":"orders-api-b","method":"POST","path":"/orders","status":502}
+{"ts":"2025-10-15T09:17:04.200Z","service":"api-gateway","request_id":"req-7301","upstream":"orders-api-b","method":"POST","path":"/orders","status":503}
+{"ts":"2025-10-15T09:17:05.100Z","service":"api-gateway","request_id":"req-7302","upstream":"orders-api-a","method":"POST","path":"/orders","status":201}
+{"ts":"2025-10-15T09:17:07.200Z","service":"api-gateway","request_id":"req-7303","upstream":"orders-api-b","method":"POST","path":"/orders","status":503}
+{"ts":"2025-10-15T09:17:08.300Z","service":"api-gateway","request_id":"req-7304","upstream":"orders-api-a","method":"POST","path":"/orders","status":201}
+{"ts":"2025-10-15T09:17:09.500Z","service":"api-gateway","request_id":"req-7305","upstream":"catalog-api","method":"GET","path":"/products","status":200}

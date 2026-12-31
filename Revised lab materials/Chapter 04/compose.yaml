@@ -1,0 +1,114 @@
+name: veriqta-lab
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    logging: *default-logging
+    networks:
+      - lab-network
+
+  redis:
+    image: redis:7.4-alpine
+    command:
+      - redis-server
+      - --save
+      - ""
+      - --appendonly
+      - "no"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    logging: *default-logging
+    networks:
+      - lab-network
+
+  orders-api:
+    image: veriqta-orders:lab
+    build:
+      context: ./application
+    environment:
+      SERVICE_NAME: orders-api
+      DB_HOST: postgres
+      DB_NAME: ${POSTGRES_DB}
+      DB_USER: ${POSTGRES_USER}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      REDIS_HOST: redis
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >
+          import urllib.request;
+          urllib.request.urlopen(
+          'http://127.0.0.1:8000/health/ready',
+          timeout=12).close()
+      interval: 10s
+      timeout: 15s
+      retries: 3
+      start_period: 15s
+    logging: *default-logging
+    networks:
+      - lab-network
+
+  notification-worker:
+    image: veriqta-orders:lab
+    command: ["python", "worker.py"]
+    environment:
+      SERVICE_NAME: notification-worker
+      REDIS_HOST: redis
+    depends_on:
+      redis:
+        condition: service_healthy
+      orders-api:
+        condition: service_started
+    logging: *default-logging
+    networks:
+      - lab-network
+
+  nginx:
+    image: nginx:1.28-alpine
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8080}:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      orders-api:
+        condition: service_started
+    logging: *default-logging
+    networks:
+      - lab-network
+
+volumes:
+  postgres-data:
+
+networks:
+  lab-network:
+    driver: bridge

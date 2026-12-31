@@ -1,0 +1,40 @@
+Incident: VQ-INC-017
+Date: 2025-11-04
+Environment: Constructed production-style evidence
+
+All timestamps use a shared synthetic UTC timeline.
+
+The cluster network implementation enforces
+Kubernetes NetworkPolicy.
+
+The supplied payment ingress policy is the only
+applicable ingress policy for the affected pods.
+
+No applicable orders egress policy prevents
+the tested communication.
+
+The intended communication architecture permits
+orders-api to contact payment-api on TCP 8443.
+
+Both payment endpoints remained ready and their
+listeners were independently confirmed.
+
+The network-flow records are normalized,
+selected observations rather than complete
+raw CNI logs or packet captures.
+
+Application records are selected, not exhaustive.
+
+No payment application records associated with
+req-17001 or req-17002 were found in the
+available application evidence.
+
+The policy rollback was authorized.
+
+The reason the orders namespace was removed
+from the policy is not supplied.
+
+No complete customer-impact count is available.
+
+One successful checkout is shown after recovery.
+Long-term stability is not established.

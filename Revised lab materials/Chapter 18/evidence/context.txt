@@ -1,0 +1,42 @@
+Incident: VQ-INC-018
+Environment: Constructed production-style evidence
+Date: 2025-11-09
+
+All timestamps use a shared synthetic UTC timeline.
+
+The application-local file contains twelve selected
+records with unique event identifiers.
+
+The centralized export was collected at 09:17 UTC
+after the logging backend recovered.
+
+The export is complete for the twelve selected event
+identifiers within the intended search scope.
+
+Collector counters describe a broader population
+than the twelve selected application records.
+
+The collector records establish that 4,000 records
+were discarded, but do not identify every discarded
+event.
+
+The missing selected event identifiers cannot be
+conclusively associated with the discard operation.
+
+The inventory delay was introduced by a configuration
+change affecting the prod-eu-2 dependency.
+
+The inventory validation operation is read-only.
+
+The logging backend's write restriction was caused
+by configured disk flood-stage protection.
+
+Storage capacity was increased through an approved
+operational procedure.
+
+The reason for the original disk-capacity exhaustion
+is not supplied.
+
+No complete customer-impact count is available.
+
+Long-term recovery stability is not established.

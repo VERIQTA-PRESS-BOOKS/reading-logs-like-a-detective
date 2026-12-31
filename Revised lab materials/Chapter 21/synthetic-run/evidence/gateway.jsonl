@@ -1,0 +1,8 @@
+{"evidence_id":"G0601","timestamp":"2025-11-12T09:42:00.505Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-fail-001","status":503,"duration_ms":505}
+{"evidence_id":"G0602","timestamp":"2025-11-12T09:42:00.705Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-fail-002","status":503,"duration_ms":505}
+{"evidence_id":"G0603","timestamp":"2025-11-12T09:42:00.905Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-fail-003","status":503,"duration_ms":505}
+{"evidence_id":"G0101","timestamp":"2025-11-12T09:42:04.115Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-hold-001","status":503,"duration_ms":8115}
+{"evidence_id":"G0201","timestamp":"2025-11-12T09:42:05.115Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-hold-002","status":503,"duration_ms":8115}
+{"evidence_id":"G0301","timestamp":"2025-11-12T09:42:06.115Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-hold-003","status":503,"duration_ms":8115}
+{"evidence_id":"G0401","timestamp":"2025-11-12T09:42:07.115Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-hold-004","status":503,"duration_ms":8115}
+{"evidence_id":"G0701","timestamp":"2025-11-12T09:42:10.150Z","environment":"production","service":"nginx","event":"request_completed","request_id":"req-recovery-001","status":201,"duration_ms":150}

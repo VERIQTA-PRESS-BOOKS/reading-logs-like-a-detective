@@ -1,0 +1,6 @@
+{"timestamp":"2025-11-03T09:39:47.000Z","pool":"orders-primary","max":8,"in_use":0,"idle":8,"pending":0}
+{"timestamp":"2025-11-03T09:40:00.000Z","pool":"orders-primary","max":8,"in_use":1,"idle":7,"pending":0}
+{"timestamp":"2025-11-03T09:41:56.000Z","pool":"orders-primary","max":8,"in_use":4,"idle":4,"pending":0}
+{"timestamp":"2025-11-03T09:41:59.000Z","pool":"orders-primary","max":8,"in_use":8,"idle":0,"pending":0}
+{"timestamp":"2025-11-03T09:42:01.000Z","pool":"orders-primary","max":8,"in_use":8,"idle":0,"pending":1}
+{"timestamp":"2025-11-03T09:42:02.000Z","pool":"orders-primary","max":8,"in_use":8,"idle":0,"pending":1}

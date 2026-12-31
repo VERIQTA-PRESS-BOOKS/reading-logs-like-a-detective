@@ -1,0 +1,34 @@
+[Unit]
+Description=VERIQTA Chapter 11 Investigation Service
+After=network.target
+StartLimitIntervalSec=30
+StartLimitBurst=3
+
+[Service]
+Type=exec
+User=veriqta-lab11
+Group=veriqta-lab11
+
+WorkingDirectory=/opt/veriqta-lab11
+
+Environment=CONFIG_PATH=/etc/veriqta-lab11/config.json
+
+ExecStart=/usr/bin/python3 /opt/veriqta-lab11/app.py
+
+Restart=on-failure
+RestartSec=2
+
+TimeoutStartSec=15
+TimeoutStopSec=10
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=veriqta-lab11
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,34 @@
+{
+  "incident_id": "VQ-INC-021",
+  "assessment_status": "investigation_in_progress",
+  "observations": [
+    {
+      "claim": "The application pool reached capacity.",
+      "status": "observed",
+      "evidence_ids": [
+        "E21001"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "Dependency latency prolonged connection ownership.",
+      "status": "strongly_supported",
+      "supporting_evidence": [
+        "E21003",
+        "E21004"
+      ],
+      "missing_evidence": [
+        "Complete request ownership timeline"
+      ]
+    }
+  ],
+  "proposed_actions": [
+    {
+      "action_type": "read_only_query",
+      "description": "Retrieve connection ownership records.",
+      "authorization_required": true
+    }
+  ],
+  "root_cause_confirmed": false
+}

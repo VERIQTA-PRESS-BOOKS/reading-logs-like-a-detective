@@ -1,0 +1,13 @@
+{
+  "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736",
+  "span_id": "00f067aa0ba902b7",
+  "parent_span_id": "1111111111111111",
+  "service": "orders-api",
+  "operation": "db.pool.acquire",
+  "start_time": "2025-11-06T14:20:01.250Z",
+  "duration_ms": 2850,
+  "attributes": {
+    "db.system.name": "postgresql",
+    "pool.name": "orders"
+  }
+}

@@ -1,0 +1,3 @@
+{"timestamp":"2025-11-09T02:16:30.000Z","host":"orders-prod-02","event":"forwarder_heartbeat_received","observer":"central-collector"}
+{"timestamp":"2025-11-09T02:18:00.000Z","host":"orders-prod-02","event":"forwarder_heartbeat_missing","observer":"central-collector"}
+{"timestamp":"2025-11-09T02:19:00.000Z","host":"orders-prod-02","event":"log_source_unavailable","observer":"central-collector"}

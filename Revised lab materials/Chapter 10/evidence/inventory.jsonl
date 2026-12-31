@@ -1,0 +1,14 @@
+{"timestamp":"2025-10-26T11:41:50.050Z","level":"INFO","event":"inventory_check_completed","request_id":"req-0801","duration_ms":35,"status":200}
+{"timestamp":"2025-10-26T11:41:56.110Z","level":"INFO","event":"inventory_check_received","request_id":"req-0901"}
+{"timestamp":"2025-10-26T11:41:56.120Z","level":"INFO","event":"artificial_delay_applied","request_id":"req-0901","delay_ms":10000}
+{"timestamp":"2025-10-26T11:41:57.110Z","level":"INFO","event":"inventory_check_received","request_id":"req-0902"}
+{"timestamp":"2025-10-26T11:41:57.120Z","level":"INFO","event":"artificial_delay_applied","request_id":"req-0902","delay_ms":10000}
+{"timestamp":"2025-10-26T11:41:58.110Z","level":"INFO","event":"inventory_check_received","request_id":"req-0903"}
+{"timestamp":"2025-10-26T11:41:58.120Z","level":"INFO","event":"artificial_delay_applied","request_id":"req-0903","delay_ms":10000}
+{"timestamp":"2025-10-26T11:41:59.110Z","level":"INFO","event":"inventory_check_received","request_id":"req-0904"}
+{"timestamp":"2025-10-26T11:41:59.120Z","level":"INFO","event":"artificial_delay_applied","request_id":"req-0904","delay_ms":10000}
+{"timestamp":"2025-10-26T11:42:06.130Z","level":"INFO","event":"inventory_check_completed","request_id":"req-0901","duration_ms":10020,"status":200}
+{"timestamp":"2025-10-26T11:42:07.130Z","level":"INFO","event":"inventory_check_completed","request_id":"req-0902","duration_ms":10020,"status":200}
+{"timestamp":"2025-10-26T11:42:08.130Z","level":"INFO","event":"inventory_check_completed","request_id":"req-0903","duration_ms":10020,"status":200}
+{"timestamp":"2025-10-26T11:42:09.130Z","level":"INFO","event":"inventory_check_completed","request_id":"req-0904","duration_ms":10020,"status":200}
+{"timestamp":"2025-10-26T11:42:10.080Z","level":"INFO","event":"inventory_check_completed","request_id":"req-1101","duration_ms":40,"status":200}

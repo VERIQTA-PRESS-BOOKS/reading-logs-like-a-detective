@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: probe-demo
+  namespace: veriqta-lab15
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: probe-demo
+
+  template:
+    metadata:
+      labels:
+        app: probe-demo
+
+    spec:
+      automountServiceAccountToken: false
+
+      containers:
+        - name: application
+          image: veriqta-k8s-lab:15.0
+          imagePullPolicy: Never
+
+          env:
+            - name: STARTUP_DELAY
+              value: "40"
+
+          ports:
+            - containerPort: 8000
+
+          resources:
+            requests:
+              cpu: 25m
+              memory: 16Mi
+            limits:
+              cpu: 250m
+              memory: 64Mi
+
+          livenessProbe:
+            httpGet:
+              path: /health/live
+              port: 8000
+
+            initialDelaySeconds: 2
+            periodSeconds: 3
+            timeoutSeconds: 1
+            failureThreshold: 2
+
+          readinessProbe:
+            httpGet:
+              path: /health/ready
+              port: 8000
+
+            periodSeconds: 3
+            failureThreshold: 2

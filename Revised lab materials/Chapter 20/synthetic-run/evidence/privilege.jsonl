@@ -1,0 +1,2 @@
+{"timestamp":"2025-11-09T02:17:02.000Z","host":"orders-prod-02","event":"privileged_command_recorded","principal":"deploy","target_user":"root","session_id":"sess-02001","tty":"pts/2","operation":"stop_service","resource":"veriqta-log-forwarder.service"}
+{"timestamp":"2025-11-09T02:17:02.410Z","host":"orders-prod-02","event":"audit_execution","audit_event_id":8201,"audit_session":41,"auid":1002,"uid":0,"euid":0,"executable":"/usr/bin/systemctl","syscall_success":true}

@@ -1,6 +1,0 @@
-[
- {"claim_id":"O1","claim_type":"application_cache_timeout","statement":"The checkout API reported a 950 ms price-cache lookup timeout","source_ids":["app-233"]},
- {"claim_id":"O2","claim_type":"database_probe_results","statement":"Two PostgreSQL connection checks reported success within their own scope","source_ids":["db-231","db-232"]},
- {"claim_id":"O3","claim_type":"deployment_recorded","statement":"Revision rev-2304 was applied to checkout-api before the failure","source_ids":["chg-231"]},
- {"claim_id":"O4","claim_type":"cache_receiver_report","statement":"The cache reported deadline exceeded for op-2307","source_ids":["cache-232"]}
-]

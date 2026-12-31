@@ -1,0 +1,10 @@
+containers:
+  - name: orders-api
+    image: registry.example.com/orders-api:3.5.0
+
+    env:
+      - name: CACHE_HOST
+        value: redis
+
+      - name: REDIS_PORT
+        value: "6379"

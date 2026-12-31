@@ -1,2 +1,0 @@
-{"timestamp":"2026-10-14T09:16:00.180Z","_BOOT_ID":"simulated-boot-20261014","unit":"veriqta-notification-worker.service","environment":"prod","origin":"application","event":"smtp_timeout","_SYSTEMD_INVOCATION_ID":"inv-worker","_PID":"5000","MESSAGE":"SMTP timeout"}
-{"timestamp":"2026-10-14T09:16:05.280Z","_BOOT_ID":"simulated-boot-20261014","unit":"veriqta-orders-api.service","environment":"staging","origin":"application","event":"startup_validation_failed","_SYSTEMD_INVOCATION_ID":"inv-b","_PID":"4402","MESSAGE":"staging configuration invalid"}

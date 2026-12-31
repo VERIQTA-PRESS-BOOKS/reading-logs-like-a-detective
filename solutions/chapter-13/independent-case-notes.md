@@ -1,3 +1,0 @@
-# VQ-RLD-CASE-013 — Independent-case evaluator notes
-
-The `Type=notify` payment-service case shows application startup and a listening socket, a helper process reporting an attempted readiness notification, a ledger availability probe, pending reconciliation, and a manager timeout. `NotifyAccess=main` requires sender attribution analysis. A successful local socket write by helper PID 5199 is **not** proof that manager PID 1 accepted READY=1; a reachable ledger is **not** proof that reconciliation completed. The logs do not distinguish whether missing/ineffective readiness notification, pending initialization, or their interaction explains the timeout. Require corroborating manager notification and application readiness records before declaring a mechanism.

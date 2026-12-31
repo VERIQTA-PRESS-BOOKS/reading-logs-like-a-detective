@@ -1,0 +1,16 @@
+Evidence package: VQ-RLD-LAB-002
+Incident: VQ-INC-002
+application.jsonl:
+Sample source application records.
+Six records.
+collected.jsonl:
+Sample output of a collection pipeline.
+Six records.
+pipeline-context.txt:
+Description of the supplied collection behavior.
+Collection time:
+Not independently documented.
+Evidence authenticity:
+Sample, constructed for instructional use.
+Evidence integrity:
+No pre-existing trusted checksum baseline supplied.

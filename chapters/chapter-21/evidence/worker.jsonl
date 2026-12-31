@@ -1,2 +1,0 @@
-{"instance":"veriqta-worker-02","kind":"consumer_connected","queue":"receipts-priority","source":"receipt-worker","time":"2026-10-14T14:02:10.000Z"}
-{"instance":"veriqta-worker-02","job_id":"receipt-unrelated-2","kind":"job_finished","queue":"receipts-priority","source":"receipt-worker","time":"2026-10-14T14:02:50.000Z"}

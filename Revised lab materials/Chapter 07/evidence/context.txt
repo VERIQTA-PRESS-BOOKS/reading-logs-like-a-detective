@@ -1,0 +1,37 @@
+Environment: Synthetic distributed order platform
+Reference timezone: UTC
+
+Gateway:
+  Host: gateway-01
+  Source timestamp: UTC wall clock
+  Request arrival: additional request instrumentation
+  Completion duration: elapsed request measurement
+
+Application:
+  Host: application-01
+  Source timestamp: local time with explicit +01:00 offset
+  Duration measurements: monotonic elapsed time
+
+Database:
+  Host: database-01
+  Source timestamp: UTC wall clock
+  Records: instrumented transaction audit events
+
+Clock calibration:
+  Measurements supplied independently
+  Validity window defined in clock-offsets.json
+  Offset convention: source minus reference
+  Uncertainty bounds supplied by the exercise
+  No clock steps within the stated validity window
+
+Evidence limitations:
+  No Redis server-side records supplied
+  No packet capture supplied
+  No complete distributed trace supplied
+  No independent final database-state query supplied
+  No duplicate-order population analysis supplied
+
+Objective:
+  Reconstruct the failed request.
+  Compare it with the successful request.
+  Identify supported and unsupported temporal claims.

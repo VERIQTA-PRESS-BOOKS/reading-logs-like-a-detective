@@ -1,0 +1,21 @@
+{
+  "reference": "lab-reference-clock",
+  "measured_at": "2025-10-21T10:41:55Z",
+  "valid_from": "2025-10-21T10:41:50Z",
+  "valid_until": "2025-10-21T10:42:10Z",
+  "offset_definition": "source_minus_reference",
+  "hosts": {
+    "gateway-01": {
+      "offset_ms": 0,
+      "uncertainty_ms": 5
+    },
+    "application-01": {
+      "offset_ms": 120,
+      "uncertainty_ms": 10
+    },
+    "database-01": {
+      "offset_ms": -350,
+      "uncertainty_ms": 15
+    }
+  }
+}

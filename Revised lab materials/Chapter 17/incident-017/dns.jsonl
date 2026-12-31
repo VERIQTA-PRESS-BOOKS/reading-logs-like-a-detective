@@ -1,0 +1,4 @@
+{"timestamp":"2025-11-04T10:14:39.900Z","source_namespace":"orders","hostname":"payment-api.payments.svc.cluster.local","rcode":"NOERROR","answer":"10.96.42.18","duration_ms":2}
+{"timestamp":"2025-11-04T10:15:00.108Z","source_namespace":"orders","hostname":"payment-api.payments.svc.cluster.local","rcode":"NOERROR","answer":"10.96.42.18","duration_ms":2}
+{"timestamp":"2025-11-04T10:15:05.098Z","source_namespace":"orders","hostname":"payment-api.payments.svc.cluster.local","rcode":"NOERROR","answer":"10.96.42.18","duration_ms":3}
+{"timestamp":"2025-11-04T10:18:02.098Z","source_namespace":"orders","hostname":"payment-api.payments.svc.cluster.local","rcode":"NOERROR","answer":"10.96.42.18","duration_ms":2}

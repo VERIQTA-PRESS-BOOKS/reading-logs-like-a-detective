@@ -1,3 +1,0 @@
-{"environment":"prod","event":"alert_fired","event_id":"al-2501","rule":"billing_invoice_5xx","source":"alerts","status":"firing","time":"2026-10-14T02:14:35.000Z","window":"02:14:00Z/02:14:35Z"}
-{"environment":"prod","event":"alert_resolved","event_id":"al-2502","resolution":"threshold_cleared","rule":"billing_invoice_5xx","source":"alerts","status":"resolved","time":"2026-10-14T02:16:18.000Z"}
-{"actor":"veriqta-oncall","environment":"prod","event":"incident_acknowledged","event_id":"al-2503","manual_mitigation_recorded":false,"source":"alerts","status":"investigating","time":"2026-10-14T02:16:21.000Z"}

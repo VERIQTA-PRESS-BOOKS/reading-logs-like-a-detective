@@ -1,0 +1,5 @@
+storage/
+captures/
+__pycache__/
+*.pyc
+.git/

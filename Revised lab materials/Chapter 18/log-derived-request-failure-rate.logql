@@ -1,0 +1,19 @@
+100 *
+sum by (service) (
+  rate(
+    {environment="production"}
+      | json
+      | event="request_completed"
+      | status >= 500
+      | __error__="" [5m]
+  )
+)
+/
+sum by (service) (
+  rate(
+    {environment="production"}
+      | json
+      | event="request_completed"
+      | __error__="" [5m]
+  )
+)

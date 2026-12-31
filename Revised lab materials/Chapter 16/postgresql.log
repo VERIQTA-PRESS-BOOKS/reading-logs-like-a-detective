@@ -1,0 +1,4 @@
+2025-11-03 09:41:56.110 UTC [4102] LOG: process 4102 still waiting for ShareLock on transaction 8124 after 1000.000 ms
+2025-11-03 09:41:56.110 UTC [4102] DETAIL: Process holding the lock: 4101.
+2025-11-03 09:41:56.110 UTC [4102] CONTEXT: while updating tuple (0,7) in relation "inventory"
+2025-11-03 09:41:56.110 UTC [4102] STATEMENT: UPDATE inventory SET reserved = reserved + 1 WHERE product_id = 'PRODUCT-001';

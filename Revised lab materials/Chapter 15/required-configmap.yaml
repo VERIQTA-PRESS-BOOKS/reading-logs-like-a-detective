@@ -1,0 +1,10 @@
+containers:
+  - name: orders-api
+    image: registry.example.com/orders-api:3.5.0
+
+    env:
+      - name: REDIS_HOST
+        valueFrom:
+          configMapKeyRef:
+            name: orders-config
+            key: REDIS_HOST

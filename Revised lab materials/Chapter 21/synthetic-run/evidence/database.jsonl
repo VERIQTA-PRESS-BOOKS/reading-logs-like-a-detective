@@ -1,0 +1,4 @@
+{"evidence_id":"D0001","timestamp":"2025-11-12T09:42:01.000Z","environment":"production","service":"postgres","event":"database_probe_completed","level":"INFO","outcome":"success","duration_ms":4}
+{"evidence_id":"D0002","timestamp":"2025-11-12T09:42:01.100Z","environment":"production","service":"postgres","event":"connection_capacity_observed","level":"INFO","total_connections":38,"max_connections":200}
+{"evidence_id":"D0003","timestamp":"2025-11-12T09:42:01.200Z","environment":"production","service":"postgres","event":"database_cpu_observed","level":"INFO","utilization_percent":17}
+{"evidence_id":"D0004","timestamp":"2025-11-12T09:42:01.300Z","environment":"production","service":"postgres","event":"transaction_state_observed","level":"INFO","idle_in_transaction":4,"application_name":"orders-api"}

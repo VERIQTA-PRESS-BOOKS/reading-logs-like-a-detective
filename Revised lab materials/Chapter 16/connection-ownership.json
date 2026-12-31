@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-11-03T09:39:48.000Z",
+  "level": "INFO",
+  "service": "orders-api",
+  "instance": "orders-api-a",
+  "event": "database_connection_acquired",
+  "request_id": "req-15990",
+  "pool": "orders-primary",
+  "connection_id": "conn-01",
+  "database_instance": "postgres-prod",
+  "backend_pid": 4101
+}

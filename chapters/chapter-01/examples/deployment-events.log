@@ -1,6 +1,0 @@
-2026-10-14T10:00:00Z INFO configuration loaded version=42
-2026-10-14T10:00:01Z INFO inventory_timeout_ms=100
-2026-10-14T10:00:02Z INFO application startup completed
-2026-10-14T10:00:05Z WARN dependency response exceeded 80ms
-2026-10-14T10:00:07Z ERROR inventory request timed out
-2026-10-14T10:00:08Z ERROR order processing failed

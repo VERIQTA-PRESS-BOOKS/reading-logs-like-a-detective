@@ -1,0 +1,24 @@
+title: SSH Failed Password Authentication
+id: 82002000-2f31-4f22-9b11-000000000020
+status: experimental
+
+description: >
+  Identifies SSH password authentication failures
+  for further aggregation and investigation.
+
+logsource:
+  product: linux
+  service: sshd
+
+detection:
+  selection:
+    message|contains: 'Failed password'
+
+  condition: selection
+
+falsepositives:
+  - Incorrect passwords
+  - Expired automation credentials
+  - Misconfigured authentication clients
+
+level: low

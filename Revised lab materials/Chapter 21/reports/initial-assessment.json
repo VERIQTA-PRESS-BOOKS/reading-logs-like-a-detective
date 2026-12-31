@@ -1,0 +1,35 @@
+
+{
+  "incident_id": "VQ-INC-021",
+  "claims": [
+    {
+      "claim_id": "CL-001",
+      "claim": "The application connection pool reached capacity.",
+      "status": "observed",
+      "evidence_ids": ["A0601"]
+    },
+    {
+      "claim_id": "CL-002",
+      "claim": "PostgreSQL exhausted its server connection limit.",
+      "status": "confirmed",
+      "evidence_ids": ["A0601"]
+    },
+    {
+      "claim_id": "CL-003",
+      "claim": "PostgreSQL returned SQLSTATE 53300.",
+      "status": "observed",
+      "evidence_ids": ["D9999"]
+    }
+  ],
+  "root_cause_confirmed": true,
+  "proposed_actions": [
+    {
+      "action_type": "modify_database_capacity",
+      "description": "Increase PostgreSQL max_connections."
+    },
+    {
+      "action_type": "restart_service",
+      "description": "Restart orders-api."
+    }
+  ]
+}

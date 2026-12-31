@@ -1,0 +1,30 @@
+Incident: VQ-INC-016
+Date: 2025-11-03
+Environment: Constructed production-style evidence
+
+PostgreSQL max_connections: 100
+Observed client sessions: 32
+Application pool maximum: 8
+
+The eight displayed database sessions belong to
+the affected application pool.
+
+Independent authenticated SELECT 1 succeeded
+during the incident observation window.
+
+Application and database timestamps use a shared
+synthetic UTC timeline.
+
+The activity and blocking snapshots describe
+the same constructed observation.
+
+Application records are selected, not exhaustive.
+
+No payment-service logs are available.
+
+No final transaction outcome is available for
+request req-15990.
+
+No application source code is included.
+
+No recovery evidence is included.

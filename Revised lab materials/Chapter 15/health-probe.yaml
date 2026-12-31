@@ -1,0 +1,31 @@
+containers:
+  - name: orders-api
+    image: registry.example.com/orders-api:3.5.0
+
+    ports:
+      - name: http
+        containerPort: 8000
+
+    startupProbe:
+      httpGet:
+        path: /health/startup
+        port: http
+      periodSeconds: 5
+      timeoutSeconds: 2
+      failureThreshold: 24
+
+    readinessProbe:
+      httpGet:
+        path: /health/ready
+        port: http
+      periodSeconds: 5
+      timeoutSeconds: 2
+      failureThreshold: 3
+
+    livenessProbe:
+      httpGet:
+        path: /health/live
+        port: http
+      periodSeconds: 10
+      timeoutSeconds: 2
+      failureThreshold: 3
